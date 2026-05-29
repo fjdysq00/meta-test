@@ -1,34 +1,54 @@
 # Meta-Test v2.0 APEX
 
-**A comprehensive testing, benchmarking & self-improvement framework for Claude Code.**
+**A comprehensive testing, security & self-improvement framework for Claude Code.**
 
-64 engines. 28 innovations. 245 skills benchmarked. 1,902 repos analyzed.
+64 engines. 28 innovations. Covers security, performance, code quality, testing, docs, and more.
 
 [![Claude Code](https://img.shields.io/badge/Claude-Code-7C3AED?style=flat-square&logo=anthropic&logoColor=white)](https://claude.ai/code)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](LICENSE)
 [![Version](https://img.shields.io/badge/Version-2.0.0-blue.svg?style=flat-square)](CHANGELOG.md)
 
+> Looking for the skill ecosystem benchmark? See [apex-benchmark](https://github.com/fjdysq00/apex-benchmark).
+
 ---
 
-## Benchmark: APEX vs 245 GitHub Skills
+## Quick Start
 
-**Method**: Binary capability analysis across 60 dimensions. 9 research batches. 12 search strategies. No simulated scores.
+```bash
+git clone https://github.com/fjdysq00/meta-test.git
+cp -r meta-test/ ~/.claude/skills/meta-test/
+```
 
-| Rank | Skill | Score | Caps | Stars |
-|------|-------|-------|------|-------|
-| **#1** | **Meta-Test v2.0 APEX** | **100.0** | **60/60** | **-** |
-| #2 | affaan-m/ECC | 23.3 | 14/60 | 197,000 |
-| #3 | ruvnet/ruflo | 21.7 | 13/60 | 56,000 |
-| #4 | wanshuiyin/ARIS | 20.0 | 12/60 | 10,900 |
-| #5 | NeoLabHQ/context-engineering-kit | 16.7 | 10/60 | 1,051 |
-| #6 | obra/superpowers | 13.3 | 8/60 | 211,000 |
-| #7 | alirezarezvani/claude-skills | 10.0 | 6/60 | 16,400 |
-| #8 | anthropics/skills | 8.3 | 5/60 | 142,000 |
-| #9 | gsd-build/get-shit-done | 8.3 | 5/60 | 63,800 |
-| #10 | code-yeongyu/oh-my-openagent | 8.3 | 5/60 | 59,900 |
-| ... | *245 skills total, all benchmarked* | | | |
+Then in Claude Code:
 
-**Head-to-Head: 245/245 benchmarked. Gap to #2: +76.7 points.**
+```
+"self-test"           # Quick health check
+"full diagnostic"     # Complete 64-engine analysis
+"security audit"      # OWASP + injection + container scan
+"analyze debt"        # Technical debt in dollars
+"predict bugs"        # Where will bugs occur?
+"cognitive score"     # How hard is this to understand?
+"semantic diff"       # What behavior changed?
+"find dead code"      # Unused code detection
+```
+
+---
+
+## 64 Engines
+
+| Category | Engines | Count |
+|----------|---------|-------|
+| **Testing** | WAE, MRST, ACF, RDS, SIL, test_prioritizer, test_data_gen, coverage_gaps | 8 |
+| **Security** | security, anti_hallucination, sql_injection_deep, container_security, license_compliance | 5 |
+| **Code Quality** | code_smells, complexity, naming, type_safety, pattern_detector, refactoring | 6 |
+| **Performance** | performance, profiler, db_optimizer, rate_limiter, concurrency | 5 |
+| **Memory** | memory, wisdom | 2 |
+| **Knowledge** | knowledge, code_dna, dna, smart_search | 4 |
+| **Workflow** | workflow, api_contract, api_tracker, cicd_analyzer, git_quality | 5 |
+| **Documentation** | docgen, doc_completeness, changelog, onboarding | 4 |
+| **Infrastructure** | migration, health_report, health_dashboard, env_validator, config_consistency | 5 |
+| **Analysis** | debt, debt_calculator, predictive_bug, predictor, semantic_diff, cognitive, cognitive_load, drift, dependency, metrics | 10 |
+| **Specialized** | accessibility, adaptive, consensus, error_recovery, i18n, logging_checker, incident, timeline, regex_builder, translator, architecture_analyzer, dead_code, dep_conflicts | 13 |
 
 ---
 
@@ -67,77 +87,17 @@
 
 ---
 
-## 64 Engines
-
-| Category | Engines | Count |
-|----------|---------|-------|
-| **Testing** | WAE, MRST, ACF, RDS, SIL, test_prioritizer, test_data_gen, coverage_gaps | 8 |
-| **Security** | security, anti_hallucination, sql_injection_deep, container_security, license_compliance | 5 |
-| **Code Quality** | code_smells, complexity, naming, type_safety, pattern_detector, refactoring | 6 |
-| **Performance** | performance, profiler, db_optimizer, rate_limiter, concurrency | 5 |
-| **Memory** | memory, wisdom | 2 |
-| **Knowledge** | knowledge, code_dna, dna, smart_search | 4 |
-| **Workflow** | workflow, api_contract, api_tracker, cicd_analyzer, git_quality | 5 |
-| **Documentation** | docgen, doc_completeness, changelog, onboarding | 4 |
-| **Infrastructure** | migration, health_report, health_dashboard, env_validator, config_consistency | 5 |
-| **Analysis** | debt, debt_calculator, predictive_bug, predictor, semantic_diff, cognitive, cognitive_load, drift, dependency, metrics | 10 |
-| **Specialized** | accessibility, adaptive, consensus, error_recovery, i18n, logging_checker, incident, timeline, regex_builder, translator, architecture_analyzer, dead_code, dep_conflicts | 13 |
-| **Testing CLI** | runner.py, comparator.py, final_v2.py, definitive_final.py | 4 scripts |
-
----
-
-## Quick Start
-
-```bash
-# Install
-git clone https://github.com/YOUR_USERNAME/meta-test.git
-cp -r meta-test/ ~/.claude/skills/meta-test/
-
-# Use in Claude Code
-"self-test"           # Quick health check (2 min)
-"full diagnostic"     # Complete 64-engine analysis
-"benchmark"           # Compare against baselines
-"security audit"      # OWASP + injection + container scan
-"analyze debt"        # Technical debt in dollars
-"predict bugs"        # Where will bugs occur?
-"cognitive score"     # How hard is this to understand?
-"semantic diff"       # What behavior changed?
-```
-
----
-
-## Research Methodology
-
-| Step | Method | Result |
-|------|--------|--------|
-| 1 | WebSearch for top skills | 82 repos found |
-| 2 | GitHub API deep search (25 queries) | 257 repos found |
-| 3 | Innovation pattern research | 15 innovation directions |
-| 4 | GitHub API domain search (25 queries) | 100+ niche repos |
-| 5 | GitHub API 2026 releases (15 queries) | 100+ new repos |
-| 6 | GitHub API final sweep (41 queries) | 150+ repos |
-| 7 | GitHub API batch A (10 queries) | 257 repos |
-| 8 | GitHub API batch B (15 domain queries) | 80+ repos |
-| 9 | Topics + Awesome Lists (28 queries) | 600+ repos |
-| **Total** | **12 search strategies** | **1,902+ repos cataloged** |
-
----
-
 ## File Structure
 
 ```
-~/.claude/skills/meta-test/
+meta-test/
 ├── SKILL.md              # Main entry point
 ├── engines/              # 64 engine files
 │   ├── __init__.py       # Shared utilities
 │   ├── security.py       # OWASP + injection + zero-trust
 │   ├── performance.py    # Big-O + N+1 detection
 │   ├── consensus.py      # 5 adversarial review strategies
-│   ├── ... (61 more)
-├── scripts/              # CLI tools
-│   ├── runner.py         # Unified CLI runner
-│   ├── definitive_final.py  # 245-skill comparison
-│   └── ... (more)
+│   └── ... (61 more)
 ├── README.md
 ├── CHANGELOG.md
 └── LICENSE
@@ -148,7 +108,3 @@ cp -r meta-test/ ~/.claude/skills/meta-test/
 ## License
 
 MIT License - see [LICENSE](LICENSE)
-
----
-
-**Meta-Test APEX: 28 innovations. 60/60 capabilities. Data-driven quality assurance.**
