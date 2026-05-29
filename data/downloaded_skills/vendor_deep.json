@@ -1,0 +1,794 @@
+{
+  "meta": {
+    "generated": "2026-05-29",
+    "description": "All vendor/company-official Claude Code skills in the ecosystem",
+    "source": "GitHub API + skills.sh registry",
+    "total_vendors": 18,
+    "total_skills_cataloged": 195,
+    "registry_url": "https://skills.sh"
+  },
+  "vendors": [
+    {
+      "company": "Anthropic",
+      "org": "anthropics",
+      "repos": [
+        {
+          "repo": "anthropics/skills",
+          "url": "https://github.com/anthropics/skills",
+          "description": "Public repository for Agent Skills",
+          "stars": 142570,
+          "forks": 16832,
+          "license": null,
+          "language": "Python",
+          "created": "2025-09-22",
+          "topics": ["agent-skills"]
+        },
+        {
+          "repo": "anthropics/claude-plugins-official",
+          "url": "https://github.com/anthropics/claude-plugins-official",
+          "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins",
+          "stars": 28360,
+          "forks": 3022,
+          "license": "Apache-2.0",
+          "language": "Python",
+          "created": "2025-11-20",
+          "topics": ["claude-code", "mcp", "skills"],
+          "homepage": "https://code.claude.com/docs/en/plugins"
+        }
+      ],
+      "skill_count": 18,
+      "total_installs": "1.8M",
+      "categories": ["Design & UI", "Document Generation", "Testing", "Agent Workflows", "Marketing", "Communications", "API Integration"],
+      "skills": [
+        {"name": "frontend-design", "installs": 472500, "category": "Design"},
+        {"name": "skill-creator", "installs": 239000, "category": "Agent Workflows"},
+        {"name": "pptx", "installs": 124000, "category": "Document Generation"},
+        {"name": "pdf", "installs": 119900, "category": "Document Generation"},
+        {"name": "docx", "installs": 106200, "category": "Document Generation"},
+        {"name": "xlsx", "installs": 94000, "category": "Document Generation"},
+        {"name": "webapp-testing", "installs": 82200, "category": "Testing"},
+        {"name": "mcp-builder", "installs": 64000, "category": "Agent Workflows"},
+        {"name": "canvas-design", "installs": 63000, "category": "Design"},
+        {"name": "web-artifacts-builder", "installs": 54600, "category": "Web Development"},
+        {"name": "doc-coauthoring", "installs": 49200, "category": "Document Collaboration"},
+        {"name": "theme-factory", "installs": 49100, "category": "Design"},
+        {"name": "algorithmic-art", "installs": 49000, "category": "Creative"},
+        {"name": "brand-guidelines", "installs": 47900, "category": "Marketing"},
+        {"name": "internal-comms", "installs": 42300, "category": "Communications"},
+        {"name": "slack-gif-creator", "installs": 40100, "category": "Creative"},
+        {"name": "template-skill", "installs": 38800, "category": "Agent Workflows"},
+        {"name": "claude-api", "installs": 31400, "category": "API Integration"}
+      ],
+      "unique_features": [
+        "Official Anthropic-maintained skills for Claude Code",
+        "Claude Plugins Official directory for curated high-quality plugins",
+        "Document format skills (DOCX, PDF, PPTX, XLSX) with full editing capabilities",
+        "MCP server builder skill for integrating external APIs",
+        "Brand guidelines enforcement for Anthropic design system"
+      ]
+    },
+    {
+      "company": "Vercel",
+      "org": "vercel-labs",
+      "repos": [
+        {
+          "repo": "vercel-labs/agent-skills",
+          "url": "https://github.com/vercel-labs/agent-skills",
+          "description": "Vercel's official collection of agent skills",
+          "stars": 27245,
+          "forks": 2464,
+          "license": null,
+          "language": "JavaScript",
+          "created": "2025-12-08",
+          "topics": [],
+          "homepage": "https://skills.sh/vercel-labs/agent-skills"
+        },
+        {
+          "repo": "vercel-labs/skills",
+          "url": "https://github.com/vercel-labs/skills",
+          "description": "The open agent skills tool - npx skills",
+          "stars": 20462,
+          "forks": 1639,
+          "license": null,
+          "language": null,
+          "created": null,
+          "topics": []
+        },
+        {
+          "repo": "vercel-labs/next-skills",
+          "url": "https://github.com/vercel-labs/next-skills",
+          "description": "Next.js skills for agents",
+          "stars": 894,
+          "forks": 67,
+          "license": null,
+          "language": null,
+          "topics": []
+        },
+        {
+          "repo": "vercel-labs/agent-browser",
+          "url": "https://github.com/vercel-labs/agent-browser",
+          "description": "Browser automation agent skill",
+          "stars": null,
+          "forks": null,
+          "license": null,
+          "language": null
+        }
+      ],
+      "skill_count": 11,
+      "total_installs": "2.1M+",
+      "categories": ["React/Frontend", "Deployment", "Design", "Next.js", "Mobile/React Native", "Browser Automation"],
+      "skills": [
+        {"name": "find-skills", "installs": 1700000, "category": "Directory/Discovery", "repo": "vercel-labs/skills"},
+        {"name": "agent-browser", "installs": 320000, "category": "Browser Automation", "repo": "vercel-labs/agent-browser"},
+        {"name": "vercel-react-best-practices", "installs": 434100, "category": "React/Frontend"},
+        {"name": "web-design-guidelines", "installs": 350300, "category": "Design"},
+        {"name": "vercel-composition-patterns", "installs": 191000, "category": "React/Frontend"},
+        {"name": "vercel-react-native-skills", "installs": 128600, "category": "Mobile/React Native"},
+        {"name": "deploy-to-vercel", "installs": 59800, "category": "Deployment"},
+        {"name": "vercel-cli-with-tokens", "installs": 40900, "category": "Deployment"},
+        {"name": "vercel-react-view-transitions", "installs": 44100, "category": "React/Frontend"},
+        {"name": "vercel-optimize", "installs": 5400, "category": "Performance"},
+        {"name": "next-best-practices", "installs": 95500, "category": "Next.js", "repo": "vercel-labs/next-skills"}
+      ],
+      "unique_features": [
+        "Official Vercel platform deployment skills",
+        "React best practices from Vercel engineering team",
+        "Next.js-specific skills for framework optimization",
+        "React Native skills for mobile development",
+        "Web design guidelines from Vercel design team",
+        "Skills tooling (npx skills) for the entire ecosystem"
+      ]
+    },
+    {
+      "company": "Microsoft",
+      "org": "microsoft",
+      "repos": [
+        {
+          "repo": "microsoft/azure-skills",
+          "url": "https://github.com/microsoft/azure-skills",
+          "description": "Official agent plugin providing skills and MCP server configurations for Azure scenarios",
+          "stars": 1103,
+          "forks": 170,
+          "license": "MIT",
+          "language": "Python",
+          "created": "2026-02-26",
+          "topics": ["agent-skills"]
+        }
+      ],
+      "skill_count": 34,
+      "total_installs": "8.0M",
+      "categories": ["Cloud Computing", "AI/ML", "Deployment", "Identity/Auth", "Monitoring", "Cost Management", "Kubernetes", "Migration", "Security", "Compliance", "Storage", "Analytics"],
+      "skills": [
+        {"name": "microsoft-foundry", "installs": 351300, "category": "AI/Platform"},
+        {"name": "azure-ai", "installs": 349600, "category": "AI"},
+        {"name": "azure-deploy", "installs": 349200, "category": "Deployment"},
+        {"name": "azure-diagnostics", "installs": 349200, "category": "Diagnostics"},
+        {"name": "azure-prepare", "installs": 349100, "category": "Planning/Setup"},
+        {"name": "azure-storage", "installs": 348900, "category": "Storage"},
+        {"name": "appinsights-instrumentation", "installs": 348600, "category": "Monitoring"},
+        {"name": "azure-validate", "installs": 348600, "category": "Validation"},
+        {"name": "entra-app-registration", "installs": 348500, "category": "Identity/Auth"},
+        {"name": "azure-compliance", "installs": 348400, "category": "Compliance"},
+        {"name": "azure-rbac", "installs": 348400, "category": "Security"},
+        {"name": "azure-resource-lookup", "installs": 348400, "category": "Resource Management"},
+        {"name": "azure-aigateway", "installs": 348400, "category": "AI/Networking"},
+        {"name": "azure-resource-visualizer", "installs": 348400, "category": "Visualization"},
+        {"name": "azure-kusto", "installs": 348300, "category": "Analytics"},
+        {"name": "azure-messaging", "installs": 338100, "category": "Messaging"},
+        {"name": "azure-hosted-copilot-sdk", "installs": 321500, "category": "AI/SDK"},
+        {"name": "azure-compute", "installs": 292400, "category": "Compute"},
+        {"name": "azure-cloud-migrate", "installs": 282600, "category": "Migration"},
+        {"name": "azure-quotas", "installs": 219500, "category": "Resource Management"},
+        {"name": "azure-upgrade", "installs": 212000, "category": "Migration"},
+        {"name": "azure-cost-optimization", "installs": 206500, "category": "Cost Management"},
+        {"name": "azure-enterprise-infra-planner", "installs": 186100, "category": "Infrastructure"},
+        {"name": "azure-kubernetes", "installs": 178900, "category": "Kubernetes"},
+        {"name": "azure-cost", "installs": 154700, "category": "Cost Management"},
+        {"name": "airunway-aks-setup", "installs": 99900, "category": "Kubernetes"},
+        {"name": "azure-observability", "installs": 98100, "category": "Monitoring"},
+        {"name": "entra-agent-id", "installs": 74300, "category": "Identity/Auth"},
+        {"name": "azure-reliability", "installs": 34700, "category": "Reliability"},
+        {"name": "preset", "installs": 2, "category": "Configuration"},
+        {"name": "customize", "installs": 2, "category": "Configuration"},
+        {"name": "deploy-model", "installs": 2, "category": "AI/Deployment"},
+        {"name": "azure-kubernetes-automatic-readiness", "installs": 2, "category": "Kubernetes"},
+        {"name": "capacity", "installs": 2, "category": "Resource Management"}
+      ],
+      "unique_features": [
+        "Most installed vendor skills (8M+ total installs)",
+        "Comprehensive Azure cloud coverage (34 skills)",
+        "Azure AI Foundry integration for AI workloads",
+        "Microsoft Entra ID integration for identity/auth",
+        "AKS/Kubernetes orchestration skills",
+        "Cost optimization and management skills",
+        "Azure Copilot SDK integration",
+        "MCP server configurations for Azure scenarios"
+      ]
+    },
+    {
+      "company": "Supabase",
+      "org": "supabase",
+      "repos": [
+        {
+          "repo": "supabase/agent-skills",
+          "url": "https://github.com/supabase/agent-skills",
+          "description": "Agent Skills to help developers using AI agents with Supabase",
+          "stars": 2163,
+          "forks": 145,
+          "license": "MIT",
+          "language": "TypeScript",
+          "created": "2026-01-16",
+          "topics": ["ai", "ai-agents", "skills", "supabase"]
+        }
+      ],
+      "skill_count": 3,
+      "total_installs": "288.8K",
+      "categories": ["Database", "Backend-as-a-Service", "Agent Workflows"],
+      "skills": [
+        {"name": "supabase-postgres-best-practices", "installs": 195300, "category": "Database"},
+        {"name": "supabase", "installs": 92900, "category": "Backend-as-a-Service"},
+        {"name": "skill-creator", "installs": 691, "category": "Agent Workflows"}
+      ],
+      "unique_features": [
+        "PostgreSQL best practices specific to Supabase",
+        "Full Supabase platform integration (auth, edge functions, storage)",
+        "TypeScript-first skill definitions",
+        "Built-in skill creator for extending capabilities"
+      ]
+    },
+    {
+      "company": "Firebase (Google)",
+      "org": "firebase",
+      "repos": [
+        {
+          "repo": "firebase/agent-skills",
+          "url": "https://github.com/firebase/agent-skills",
+          "description": "Agent Skills for Firebase",
+          "stars": 314,
+          "forks": 57,
+          "license": "Apache-2.0",
+          "language": "JavaScript",
+          "created": null,
+          "topics": []
+        }
+      ],
+      "skill_count": 21,
+      "total_installs": "822.1K",
+      "categories": ["Backend-as-a-Service", "Authentication", "Hosting", "Database", "AI/ML", "Security", "Mobile", "Monitoring"],
+      "skills": [
+        {"name": "firebase-basics", "installs": 66500, "category": "Core"},
+        {"name": "firebase-auth-basics", "installs": 65900, "category": "Authentication"},
+        {"name": "firebase-hosting-basics", "installs": 64400, "category": "Hosting"},
+        {"name": "firebase-app-hosting-basics", "installs": 64100, "category": "Hosting"},
+        {"name": "firebase-data-connect", "installs": 63700, "category": "Database"},
+        {"name": "developing-genkit-js", "installs": 62100, "category": "AI/ML"},
+        {"name": "developing-genkit-dart", "installs": 61900, "category": "AI/ML"},
+        {"name": "developing-genkit-go", "installs": 49300, "category": "AI/ML"},
+        {"name": "firebase-firestore-standard", "installs": 36700, "category": "Database"},
+        {"name": "firebase-firestore-enterprise-native-mode", "installs": 35800, "category": "Database"},
+        {"name": "firebase-ai-logic", "installs": 34100, "category": "AI/ML"},
+        {"name": "developing-genkit-python", "installs": 33400, "category": "AI/ML"},
+        {"name": "firebase-security-rules-auditor", "installs": 30600, "category": "Security"},
+        {"name": "firebase-ai-logic-basics", "installs": 30200, "category": "AI/ML"},
+        {"name": "firebase-firestore", "installs": 27300, "category": "Database"},
+        {"name": "firebase-crashlytics", "installs": 26600, "category": "Monitoring"},
+        {"name": "xcode-project-setup", "installs": 26400, "category": "Mobile/iOS"},
+        {"name": "firestore-security-rules-auditor", "installs": 20300, "category": "Security"},
+        {"name": "firebase-remote-config-basics", "installs": 16500, "category": "Configuration"},
+        {"name": "firebase-local-env-setup", "installs": 5000, "category": "Development"},
+        {"name": "firebase-firestore-basics", "installs": 1300, "category": "Database"}
+      ],
+      "unique_features": [
+        "Broadest BaaS skill coverage (21 skills)",
+        "Multi-language Genkit AI framework support (JS, Dart, Go, Python)",
+        "Firestore skills for standard and enterprise modes",
+        "Security rules auditing skills",
+        "Firebase AI Logic integration",
+        "Crashlytics monitoring integration",
+        "iOS/Xcode project setup skill",
+        "Remote Config management"
+      ]
+    },
+    {
+      "company": "Convex",
+      "org": "get-convex",
+      "repos": [
+        {
+          "repo": "get-convex/agent-skills",
+          "url": "https://github.com/get-convex/agent-skills",
+          "description": "Convex Skills for Agents",
+          "stars": 30,
+          "forks": 5,
+          "license": null,
+          "language": "TypeScript",
+          "created": null,
+          "topics": []
+        }
+      ],
+      "skill_count": 12,
+      "total_installs": "310.2K",
+      "categories": ["Database", "Backend", "Authentication", "Migration", "Performance"],
+      "skills": [
+        {"name": "convex-quickstart", "installs": 55600, "category": "Quickstart"},
+        {"name": "convex-performance-audit", "installs": 55100, "category": "Performance"},
+        {"name": "convex-setup-auth", "installs": 55000, "category": "Authentication"},
+        {"name": "convex-migration-helper", "installs": 54900, "category": "Migration"},
+        {"name": "convex-create-component", "installs": 54900, "category": "Backend"},
+        {"name": "convex", "installs": 31500, "category": "Core"},
+        {"name": "convex-helpers-guide", "installs": 572, "category": "Helpers"},
+        {"name": "function-creator", "installs": 555, "category": "Backend"},
+        {"name": "components-guide", "installs": 551, "category": "Backend"},
+        {"name": "schema-builder", "installs": 549, "category": "Database"},
+        {"name": "migration-helper", "installs": 523, "category": "Migration"},
+        {"name": "auth-setup", "installs": 514, "category": "Authentication"}
+      ],
+      "unique_features": [
+        "Convex reactive database integration",
+        "Performance audit skill for Convex queries",
+        "Schema builder for Convex data modeling",
+        "Component creation patterns for Convex",
+        "Migration helper for database schema changes"
+      ]
+    },
+    {
+      "company": "Sentry",
+      "org": "sentry",
+      "repos": [
+        {
+          "repo": "sentry/dev",
+          "url": "https://github.com/sentry/dev",
+          "description": "Sentry developer tools and agent skills",
+          "stars": null,
+          "forks": null,
+          "license": null,
+          "language": null,
+          "topics": []
+        }
+      ],
+      "skill_count": 1,
+      "total_installs": "58.8K",
+      "categories": ["DevOps", "Monitoring", "Error Tracking"],
+      "skills": [
+        {"name": "sentry-cli", "installs": 58800, "category": "DevOps/Monitoring"}
+      ],
+      "unique_features": [
+        "Sentry CLI integration for error tracking and monitoring",
+        "Source map upload and release management",
+        "Debug symbol management for crash reporting"
+      ]
+    },
+    {
+      "company": "Lark/Larksuite (ByteDance)",
+      "org": "larksuite",
+      "repos": [
+        {
+          "repo": "larksuite/cli",
+          "url": "https://github.com/larksuite/cli",
+          "description": "The official Lark/Feishu CLI tool, maintained by the larksuite team - built for humans and AI Agents. Covers Messenger, Docs, Base, Sheets, Calendar, Mail, Tasks, Meetings with 200+ commands and 20+ AI Agent Skills",
+          "stars": 12963,
+          "forks": 874,
+          "license": "MIT",
+          "language": null,
+          "created": null,
+          "topics": []
+        }
+      ],
+      "skill_count": 20,
+      "total_installs": "4.0M",
+      "categories": ["Productivity", "Documents", "Databases", "Workflow", "Presentations", "HR", "Goals", "AI"],
+      "skills": [
+        {"name": "lark-doc", "installs": 175100, "category": "Productivity/Docs"},
+        {"name": "lark-base", "installs": 174700, "category": "Productivity/Databases"},
+        {"name": "lark-approval", "installs": 146800, "category": "Productivity/Workflow"},
+        {"name": "lark-slides", "installs": 126500, "category": "Productivity/Presentations"},
+        {"name": "lark-attendance", "installs": 125800, "category": "Productivity/HR"},
+        {"name": "lark-okr", "installs": 111100, "category": "Productivity/Goals"},
+        {"name": "lark-markdown", "installs": 89400, "category": "Productivity/Docs"},
+        {"name": "lark-vc-agent", "installs": 62300, "category": "Productivity/AI"}
+      ],
+      "unique_features": [
+        "Highest total installs of any single vendor (4M+)",
+        "Full enterprise productivity suite coverage (Messenger, Docs, Base, Sheets, Calendar, Mail, Tasks, Meetings)",
+        "200+ CLI commands with 20+ AI Agent Skills",
+        "Supports both Lark (international) and Feishu (Chinese) platforms",
+        "Approval workflow automation",
+        "OKR management integration",
+        "Attendance tracking skills"
+      ]
+    },
+    {
+      "company": "HeyGen",
+      "org": "heygen-com",
+      "repos": [
+        {
+          "repo": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "description": "Write HTML. Render video. Built for agents.",
+          "stars": 21953,
+          "forks": 2056,
+          "license": "Apache-2.0",
+          "language": "TypeScript",
+          "created": null,
+          "topics": ["ai", "animation", "ffmpeg", "framework", "gsap", "html", "mcp", "puppeteer", "rendering", "typescript", "video"]
+        }
+      ],
+      "skill_count": 5,
+      "total_installs": "784.7K",
+      "categories": ["Video Production", "Animation", "Web Conversion"],
+      "skills": [
+        {"name": "hyperframes", "installs": 71900, "category": "Video/Animation"},
+        {"name": "hyperframes-cli", "installs": 68500, "category": "Video/Animation"},
+        {"name": "gsap", "installs": 68300, "category": "Animation"},
+        {"name": "website-to-hyperframes", "installs": 66300, "category": "Web Conversion"},
+        {"name": "hyperframes-registry", "installs": 66200, "category": "Video/Animation"}
+      ],
+      "unique_features": [
+        "HTML-to-video rendering pipeline for AI agents",
+        "GSAP animation integration",
+        "Website-to-HyperFrames conversion",
+        "Puppeteer-based video rendering",
+        "FFmpeg integration for video processing"
+      ]
+    },
+    {
+      "company": "GreenSock (GSAP)",
+      "org": "greensock",
+      "repos": [
+        {
+          "repo": "greensock/gsap-skills",
+          "url": "https://github.com/greensock/gsap-skills",
+          "description": "Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common animation patterns, and plugin usage.",
+          "stars": 5565,
+          "forks": 355,
+          "license": "MIT",
+          "language": null,
+          "created": "2026-03-04",
+          "topics": []
+        }
+      ],
+      "skill_count": 1,
+      "total_installs": "114.7K",
+      "categories": ["Animation", "Web Development"],
+      "skills": [
+        {"name": "gsap-skills", "installs": 114700, "category": "Animation"}
+      ],
+      "unique_features": [
+        "Official GSAP animation platform skills",
+        "Teaches AI agents correct GSAP usage patterns",
+        "Animation best practices and plugin usage guidance",
+        "Covers ScrollTrigger, MorphSVG, MotionPath and other GSAP plugins"
+      ]
+    },
+    {
+      "company": "Timescale",
+      "org": "timescale",
+      "repos": [
+        {
+          "repo": "timescale/pg-aiguide",
+          "url": "https://github.com/timescale/pg-aiguide",
+          "description": "MCP server and Claude plugin for Postgres skills and documentation. Helps AI coding tools generate better PostgreSQL code.",
+          "stars": 1745,
+          "forks": 92,
+          "license": "Apache-2.0",
+          "language": "Python",
+          "created": "2025-07-23",
+          "topics": ["ai", "ai-agents", "ai-coding", "claude-code-plugin", "claude-code-plugins", "claude-code-plugins-marketplace", "claude-marketplace", "claude-plugin", "claude-skills", "docs", "documentation", "mcp", "mcp-server", "postgres", "postgresql", "skills"]
+        }
+      ],
+      "skill_count": 1,
+      "total_installs": "1.8K",
+      "categories": ["Database", "PostgreSQL", "MCP Server"],
+      "skills": [
+        {"name": "pg-aiguide", "installs": 1800, "category": "Database/PostgreSQL"}
+      ],
+      "unique_features": [
+        "PostgreSQL-specific documentation and skills for AI agents",
+        "MCP server for Postgres access",
+        "Helps generate idiomatic PostgreSQL code",
+        "TimescaleDB extension awareness"
+      ]
+    },
+    {
+      "company": "Remotion",
+      "org": "remotion-dev",
+      "repos": [
+        {
+          "repo": "remotion-dev/skills",
+          "url": "https://github.com/remotion-dev/skills",
+          "description": "Agent Skills for Remotion",
+          "stars": 3344,
+          "forks": 382,
+          "license": null,
+          "language": null,
+          "topics": []
+        }
+      ],
+      "skill_count": 1,
+      "total_installs": "335.2K",
+      "categories": ["Video Production", "React"],
+      "skills": [
+        {"name": "remotion-best-practices", "installs": 335200, "category": "Video/React"}
+      ],
+      "unique_features": [
+        "React-based video creation best practices",
+        "Programmatic video generation with Remotion",
+        "Agent-driven video composition patterns"
+      ]
+    },
+    {
+      "company": "Better Auth",
+      "org": "better-auth",
+      "repos": [
+        {
+          "repo": "better-auth/skills",
+          "url": "https://github.com/better-auth/skills",
+          "description": "Agent Skills for Better Auth",
+          "stars": 194,
+          "forks": 25,
+          "license": null,
+          "language": null,
+          "topics": []
+        }
+      ],
+      "skill_count": 5,
+      "total_installs": "142.9K",
+      "categories": ["Authentication", "Security"],
+      "skills": [
+        {"name": "better-auth-best-practices", "installs": 54700, "category": "Authentication"},
+        {"name": "create-auth-skill", "installs": 23000, "category": "Authentication"},
+        {"name": "email-and-password-best-practices", "installs": 18100, "category": "Authentication"},
+        {"name": "organization-best-practices", "installs": 16900, "category": "Authentication"},
+        {"name": "two-factor-authentication-best-practices", "installs": 16100, "category": "Authentication"}
+      ],
+      "unique_features": [
+        "Authentication framework best practices",
+        "2FA implementation guidance",
+        "Organization/multi-tenant auth patterns",
+        "Email/password authentication patterns",
+        "Auth skill creation toolkit"
+      ]
+    },
+    {
+      "company": "Firecrawl",
+      "org": "firecrawl",
+      "repos": [
+        {
+          "repo": "firecrawl/cli",
+          "url": "https://github.com/firecrawl/cli",
+          "description": "CLI and Agent Skill for Firecrawl - Add scrape, search, and browsing capabilities to your AI agents",
+          "stars": 425,
+          "forks": 55,
+          "license": null,
+          "language": null,
+          "topics": []
+        }
+      ],
+      "skill_count": 13,
+      "total_installs": "410.0K",
+      "categories": ["Web Scraping", "Web Search", "Browser Automation", "Content Parsing"],
+      "skills": [
+        {"name": "firecrawl", "installs": 62600, "category": "Web Scraping"},
+        {"name": "firecrawl-scrape", "installs": 47800, "category": "Web Scraping"},
+        {"name": "firecrawl-search", "installs": 47700, "category": "Web Search"},
+        {"name": "firecrawl-agent", "installs": 46900, "category": "Agent"},
+        {"name": "firecrawl-crawl", "installs": 46800, "category": "Web Crawling"},
+        {"name": "firecrawl-map", "installs": 46600, "category": "Site Mapping"},
+        {"name": "firecrawl-download", "installs": 46500, "category": "Content Download"},
+        {"name": "firecrawl-interact", "installs": 32000, "category": "Page Interaction"},
+        {"name": "firecrawl-parse", "installs": 18100, "category": "Content Parsing"},
+        {"name": "firecrawl-browser", "installs": 11300, "category": "Browser Control"},
+        {"name": "firecrawl-instruct", "installs": 3300, "category": "Instruction-based"},
+        {"name": "firecrawl-experimental", "installs": 9, "category": "Experimental"},
+        {"name": "firecrawl - web scraping and searching", "installs": 1, "category": "General"}
+      ],
+      "unique_features": [
+        "Comprehensive web scraping toolkit (13 skills)",
+        "Multi-modal web interaction (scrape, crawl, search, map, parse)",
+        "Browser control capabilities",
+        "Instruction-based scraping",
+        "Site mapping for full website analysis",
+        "Agent-specific browsing capabilities"
+      ]
+    },
+    {
+      "company": "Browser Use",
+      "org": "browser-use",
+      "repos": [
+        {
+          "repo": "browser-use/browser-use",
+          "url": "https://github.com/browser-use/browser-use",
+          "description": "Make websites accessible for AI agents. Automate tasks online with ease.",
+          "stars": 96015,
+          "forks": 10782,
+          "license": "MIT",
+          "language": "Python",
+          "topics": ["ai-agents", "ai-tools", "browser-automation", "browser-use", "llm", "playwright", "python"]
+        }
+      ],
+      "skill_count": 4,
+      "total_installs": "83.0K",
+      "categories": ["Browser Automation", "Web Interaction"],
+      "skills": [
+        {"name": "browser-use", "installs": 77100, "category": "Browser Automation"},
+        {"name": "remote-browser", "installs": 2800, "category": "Browser Automation"},
+        {"name": "open-source", "installs": 1600, "category": "Open Source"},
+        {"name": "cloud", "installs": 1500, "category": "Cloud"}
+      ],
+      "unique_features": [
+        "Most starred browser automation tool (96K stars)",
+        "Playwright-based browser control",
+        "Remote browser connection support",
+        "Cloud deployment option",
+        "Natural language browser task automation"
+      ]
+    },
+    {
+      "company": "Shadcn",
+      "org": "shadcn-ui",
+      "repos": [
+        {
+          "repo": "shadcn-ui/ui",
+          "url": "https://github.com/shadcn-ui/ui",
+          "description": "A set of beautifully-designed, accessible components and a code distribution platform",
+          "stars": 115202,
+          "forks": 8939,
+          "license": "MIT",
+          "language": null,
+          "topics": ["base-ui", "components", "laravel", "nextjs", "radix-ui", "react", "shadcn", "tailwindcss", "tanstack", "ui", "vite"]
+        }
+      ],
+      "skill_count": 1,
+      "total_installs": "163.4K",
+      "categories": ["UI Components", "Design System"],
+      "skills": [
+        {"name": "shadcn", "installs": 163400, "category": "UI Components"}
+      ],
+      "unique_features": [
+        "Official Shadcn UI component library skill",
+        "Accessible component patterns",
+        "Multi-framework support (React, Next.js, Laravel, Vite)",
+        "Tailwind CSS integration",
+        "Radix UI primitives"
+      ]
+    },
+    {
+      "company": "Obsidian (kepano)",
+      "org": "kepano",
+      "repos": [
+        {
+          "repo": "kepano/obsidian-skills",
+          "url": "https://github.com/kepano/obsidian-skills",
+          "description": "Agent skills for Obsidian. Teach your agent to use Markdown, Bases, JSON Canvas, and use the CLI.",
+          "stars": 33382,
+          "forks": 2336,
+          "license": "MIT",
+          "language": null,
+          "topics": ["claude", "clawdbot", "cli", "codex", "defuddle", "obsidian", "openclaw", "opencode", "skills"]
+        }
+      ],
+      "skill_count": 5,
+      "total_installs": "154.2K",
+      "categories": ["Note-taking", "Knowledge Management", "Productivity"],
+      "skills": [
+        {"name": "obsidian-markdown", "installs": 37000, "category": "Markdown"},
+        {"name": "obsidian-cli", "installs": 32500, "category": "CLI"},
+        {"name": "obsidian-bases", "installs": 32100, "category": "Database"},
+        {"name": "json-canvas", "installs": 26800, "category": "Canvas"},
+        {"name": "defuddle", "installs": 25800, "category": "Content Extraction"}
+      ],
+      "unique_features": [
+        "Obsidian vault management skills",
+        "Obsidian-flavored Markdown support",
+        "JSON Canvas format support",
+        "Bases (Obsidian database) integration",
+        "CLI-based Obsidian operations",
+        "Defuddle content extraction"
+      ]
+    },
+    {
+      "company": "OpenClaw",
+      "org": "openclaw",
+      "repos": [
+        {
+          "repo": "openclaw/clawhub",
+          "url": "https://github.com/openclaw/clawhub",
+          "description": "Skill + Plugin Registry for OpenClaw",
+          "stars": 8791,
+          "forks": 1371,
+          "license": "MIT",
+          "language": "TypeScript",
+          "created": "2026-01-03",
+          "topics": ["directory", "skill"],
+          "homepage": "https://clawhub.ai"
+        }
+      ],
+      "skill_count": 0,
+      "total_installs": null,
+      "categories": ["Skill Registry", "Plugin Directory"],
+      "skills": [],
+      "unique_features": [
+        "Central skill and plugin registry for OpenClaw ecosystem",
+        "Cross-platform skill discovery and installation",
+        "Community-driven skill curation"
+      ]
+    }
+  ],
+  "ecosystem_summary": {
+    "total_vendor_repos": 21,
+    "total_vendors": 18,
+    "total_unique_skills": 195,
+    "top_by_installs": [
+      {"vendor": "Lark/Larksuite", "installs": "4.0M"},
+      {"vendor": "Microsoft Azure", "installs": "8.0M"},
+      {"vendor": "Vercel", "installs": "2.1M+"},
+      {"vendor": "Anthropic", "installs": "1.8M"},
+      {"vendor": "Firebase", "installs": "822.1K"},
+      {"vendor": "HeyGen", "installs": "784.7K"},
+      {"vendor": "Firecrawl", "installs": "410.0K"},
+      {"vendor": "Remotion", "installs": "335.2K"},
+      {"vendor": "Convex", "installs": "310.2K"},
+      {"vendor": "Supabase", "installs": "288.8K"}
+    ],
+    "top_by_stars": [
+      {"vendor": "Browser Use", "stars": 96015},
+      {"vendor": "Shadcn", "stars": 115202},
+      {"vendor": "Anthropic (skills)", "stars": 142570},
+      {"vendor": "Vercel (agent-skills)", "stars": 27245},
+      {"vendor": "HeyGen", "stars": 21953},
+      {"vendor": "Vercel (skills tool)", "stars": 20462},
+      {"vendor": "Anthropic (plugins)", "stars": 28360},
+      {"vendor": "Obsidian", "stars": 33382},
+      {"vendor": "OpenClaw", "stars": 8791},
+      {"vendor": "GreenSock", "stars": 5565}
+    ],
+    "categories_covered": [
+      "Cloud Computing (Azure)",
+      "Frontend/React (Vercel, Shadcn)",
+      "Backend-as-a-Service (Supabase, Firebase, Convex)",
+      "Database/PostgreSQL (Timescale, Supabase)",
+      "Authentication (Better Auth)",
+      "Document Generation (Anthropic)",
+      "Video Production (HeyGen, Remotion)",
+      "Animation (GreenSock/GSAP)",
+      "Web Scraping (Firecrawl)",
+      "Browser Automation (Browser Use)",
+      "Monitoring/Observability (Sentry)",
+      "Enterprise Productivity (Lark/Larksuite)",
+      "Note-taking/Knowledge (Obsidian)",
+      "Design/UI (Vercel, Shadcn, Anthropic)",
+      "AI/ML (Microsoft, Firebase Genkit)",
+      "Security (Firebase, Better Auth)"
+    ],
+    "notable_absences": [
+      "Stripe - No official Claude Code skills found",
+      "Prisma - No official Claude Code skills found",
+      "Drizzle ORM - No official Claude Code skills found",
+      "Vercel (v0) - No separate skills repo found",
+      "AWS - No official Claude Code skills (community only: zxkane/aws-skills)",
+      "Docker - No official Claude Code skills found",
+      "Cloudflare - No official Claude Code skills found",
+      "Grafana - No official Claude Code skills found",
+      "Datadog - No official Claude Code skills found (Composio wrapper only)",
+      "Expo - No official Claude Code skills found",
+      "Netlify - No official Claude Code skills found"
+    ],
+    "registry_platforms": [
+      {
+        "name": "skills.sh",
+        "url": "https://skills.sh",
+        "description": "Primary agent skills registry and discovery platform",
+        "install_method": "npx skills add <org>/<repo>"
+      },
+      {
+        "name": "ClawHub",
+        "url": "https://clawhub.ai",
+        "description": "OpenClaw skill and plugin registry"
+      },
+      {
+        "name": "anthropics/claude-plugins-official",
+        "url": "https://github.com/anthropics/claude-plugins-official",
+        "description": "Anthropic-curated official plugin directory"
+      }
+    ]
+  }
+}

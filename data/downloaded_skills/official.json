@@ -1,0 +1,615 @@
+{
+  "metadata": {
+    "generated": "2026-05-28",
+    "description": "Comprehensive catalog of official Anthropic and Microsoft skills for Claude Code",
+    "total_skills_found": {
+      "anthropics_skills": 17,
+      "anthropics_official_plugins_internal": 38,
+      "anthropics_official_plugins_external": 15,
+      "anthropics_knowledge_work_plugins": 20,
+      "microsoft_skills_main": 174,
+      "microsoft_azure_skills": 23,
+      "microsoft_power_platform": 4,
+      "microsoft_copilot_studio": 4,
+      "microsoft_fabric": 4,
+      "microsoft_other_repos": 4,
+      "google_skills": 0,
+      "openai_skills": 0
+    }
+  },
+
+  "anthropics": {
+    "skills_repo": {
+      "name": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "stars": 143000,
+      "forks": 16800,
+      "license": "Apache-2.0 (document skills are source-available)",
+      "description": "Public repository for Agent Skills. The canonical collection of official Anthropic skills.",
+      "spec": "https://agentskills.io/specification",
+      "skills": [
+        {
+          "name": "algorithmic-art",
+          "path": "skills/algorithmic-art/SKILL.md",
+          "category": "creative-design",
+          "description": "Creating algorithmic art via p5.js with seeded randomness and interactive parameter exploration. Two-step process: create algorithmic philosophy as .md file, then express as p5.js generative art in .html/.js files.",
+          "unique_capabilities": [
+            "Algorithmic philosophy creation (computational aesthetic movements)",
+            "P5.js generative art with seeded randomness",
+            "Interactive parameter exploration with sidebar controls",
+            "Five example philosophies: Organic Turbulence, Quantum Harmonics, Recursive Whispers, Field Dynamics, Stochastic Crystallization",
+            "1200x1200 canvas with Anthropic branding",
+            "Seed-based reproducibility (same seed = identical output)",
+            "PNG download capability"
+          ],
+          "trigger": "Requests for generative art, flow fields, particle systems, algorithmic art"
+        },
+        {
+          "name": "brand-guidelines",
+          "path": "skills/brand-guidelines/SKILL.md",
+          "category": "design",
+          "description": "Applies Anthropic official brand colors and typography to any artifact. Enforces Poppins/Lora fonts and specific color palette.",
+          "unique_capabilities": [
+            "Anthropic brand color palette (Dark #141413, Light #faf9f5, Orange #d97757, Blue #6a9bcc, Green #788c5d)",
+            "Typography enforcement (Poppins headings, Lora body text)",
+            "Smart font fallback (Arial/Georgia)",
+            "Shape and accent color cycling"
+          ],
+          "trigger": "Brand colors, style guidelines, visual formatting, company design standards"
+        },
+        {
+          "name": "canvas-design",
+          "path": "skills/canvas-design/SKILL.md",
+          "category": "creative-design",
+          "description": "Create beautiful visual art in .png and .pdf using design philosophy. Two-step process: design philosophy creation then canvas expression.",
+          "unique_capabilities": [
+            "Design philosophy/aesthetic movement creation (4-6 paragraphs)",
+            "Museum-quality PDF/PNG output",
+            "Subtle conceptual seed embedding for knowledgeable viewers",
+            "Multi-page coffee-table-book style variations",
+            "Typography as art (thin fonts, minimal text)",
+            "Five example philosophies: Concrete Poetry, Chromatic Language, Analog Meditation, Organic Systems, Geometric Silence"
+          ],
+          "trigger": "Poster, piece of art, design, static visual piece creation"
+        },
+        {
+          "name": "claude-api",
+          "path": "skills/claude-api/SKILL.md",
+          "category": "engineering",
+          "description": "Building, debugging, and optimizing Claude API/Anthropic SDK apps with prompt caching. Also handles migrating between model versions. Comprehensive reference for Python, TypeScript, Java, Go, Ruby, C#, PHP, and cURL.",
+          "unique_capabilities": [
+            "Multi-language SDK support (Python, TypeScript, Java, Go, Ruby, C#, PHP, cURL)",
+            "Prompt caching optimization with breakpoint strategy",
+            "Managed Agents beta integration",
+            "Model migration guides (4.5 to 4.6 to 4.7)",
+            "Adaptive thinking configuration",
+            "Compaction for long-running conversations",
+            "Batch processing and Files API",
+            "Structured outputs with output_config.format",
+            "Task budgets (Opus 4.7)",
+            "Current model pricing table (cached 2026-04-15)"
+          ],
+          "trigger": "Code importing anthropic SDK, Claude API questions, model migration, prompt caching, Managed Agents"
+        },
+        {
+          "name": "doc-coauthoring",
+          "path": "skills/doc-coauthoring/SKILL.md",
+          "category": "enterprise-communication",
+          "description": "Structured three-stage workflow for co-authoring documentation: Context Gathering, Refinement and Structure, and Reader Testing.",
+          "unique_capabilities": [
+            "Three-stage co-authoring workflow",
+            "Context gathering with info dumping and 5-10 clarifying questions",
+            "Section-by-section iterative refinement (brainstorm, curate, gap check, draft)",
+            "Reader testing with fresh Claude (no context bleed) via sub-agents",
+            "Quality checking after quiet iterations",
+            "Near-completion flow/consistency/redundancy review"
+          ],
+          "trigger": "Write docs, proposals, specs, PRDs, RFCs, technical documentation"
+        },
+        {
+          "name": "docx",
+          "path": "skills/docx/SKILL.md",
+          "category": "document",
+          "description": "DOCX document creation and editing. Source-available, powers Claude document capabilities.",
+          "unique_capabilities": ["Word document creation and editing"],
+          "license": "Source-available (not open source)"
+        },
+        {
+          "name": "frontend-design",
+          "path": "skills/frontend-design/SKILL.md",
+          "category": "engineering-design",
+          "description": "Guides creation of distinctive, production-grade frontend interfaces that avoid generic AI aesthetics. Emphasizes bold aesthetic direction across typography, color, motion, spatial composition, and visual details.",
+          "unique_capabilities": [
+            "Anti-AI-slop design philosophy (explicitly bans Inter, Roboto, Arial, purple gradients)",
+            "Bold aesthetic direction across 5 dimensions: Purpose, Tone, Constraints, Differentiation",
+            "Typography guidance (distinctive display + refined body fonts)",
+            "CSS variable-based theming with dominant colors and sharp accents",
+            "Motion design (CSS-only for HTML, Motion library for React)",
+            "Spatial composition (asymmetry, overlap, diagonal flow, grid-breaking)",
+            "Backgrounds/atmosphere (gradient meshes, noise textures, geometric patterns)"
+          ],
+          "trigger": "Building web components, pages, artifacts, posters, or applications"
+        },
+        {
+          "name": "internal-comms",
+          "path": "skills/internal-comms/SKILL.md",
+          "category": "enterprise-communication",
+          "description": "Resources for writing internal communications using company-preferred formats. Covers 3P updates, newsletters, FAQs, status reports, leadership updates, incident reports.",
+          "unique_capabilities": [
+            "3P (Progress, Plans, Problems) update format",
+            "Company newsletter templates",
+            "FAQ response formatting",
+            "Incident report structure",
+            "Modular guideline files in examples/ directory"
+          ],
+          "trigger": "Status reports, leadership updates, 3P updates, company newsletters, FAQs, incident reports, project updates"
+        },
+        {
+          "name": "mcp-builder",
+          "path": "skills/mcp-builder/SKILL.md",
+          "category": "engineering",
+          "description": "Comprehensive guide for creating high-quality MCP (Model Context Protocol) servers. Covers four phases: research/planning, implementation, review/test, and evaluation creation.",
+          "unique_capabilities": [
+            "Four-phase MCP server development process",
+            "Protocol documentation research with sitemap crawling",
+            "TypeScript and Python SDK guidance",
+            "Zod/Pydantic input schema design",
+            "Tool annotations (readOnlyHint, destructiveHint, idempotentHint, openWorldHint)",
+            "Streamable HTTP and stdio transport selection",
+            "10-question evaluation suite creation with XML format",
+            "MCP Best Practices reference integration"
+          ],
+          "trigger": "Creating MCP servers, Model Context Protocol development"
+        },
+        {
+          "name": "pdf",
+          "path": "skills/pdf/SKILL.md",
+          "category": "document",
+          "description": "PDF document creation and editing. Source-available, powers Claude document capabilities.",
+          "unique_capabilities": ["PDF creation and editing"],
+          "license": "Source-available (not open source)"
+        },
+        {
+          "name": "pptx",
+          "path": "skills/pptx/SKILL.md",
+          "category": "document",
+          "description": "PowerPoint presentation creation and editing. Source-available, powers Claude document capabilities.",
+          "unique_capabilities": ["PowerPoint creation and editing"],
+          "license": "Source-available (not open source)"
+        },
+        {
+          "name": "skill-creator",
+          "path": "skills/skill-creator/SKILL.md",
+          "category": "meta",
+          "description": "Iterative process for creating, editing, optimizing, testing, and benchmarking skills. Includes test case evaluation workflow with subagent spawning, grading, aggregation, and HTML-based review viewer.",
+          "unique_capabilities": [
+            "Iterative skill creation with test-and-refine loop",
+            "Subagent-based test case execution (with-skill and baseline parallel runs)",
+            "Automated benchmarking with timing data capture",
+            "Grading and aggregation pipeline",
+            "HTML eval-viewer with feedback.json",
+            "Description optimization with 20 eval queries",
+            "Automated trigger accuracy optimization via scripts.run_loop",
+            "Adapted for Claude.ai (no subagents) and Cowork environments"
+          ],
+          "trigger": "Creating, editing, optimizing, testing, benchmarking skills"
+        },
+        {
+          "name": "slack-gif-creator",
+          "path": "skills/slack-gif-creator/SKILL.md",
+          "category": "creative-design",
+          "description": "Toolkit for creating animated GIFs optimized for Slack with PIL-based drawing, easing functions, and animation concepts.",
+          "unique_capabilities": [
+            "Slack-optimized GIF constraints (128x128 emoji, 480x480 message)",
+            "GIFBuilder with frame assembly and optimization",
+            "Validator for Slack requirements",
+            "Easing functions (bounce, elastic, back, etc.)",
+            "Animation concepts (shake, pulse, bounce, spin, fade, slide, zoom, explode)",
+            "PIL ImageDraw primitive-based graphics",
+            "User-uploaded image support"
+          ],
+          "trigger": "Animated GIFs for Slack like 'make me a GIF of X doing Y for Slack'"
+        },
+        {
+          "name": "theme-factory",
+          "path": "skills/theme-factory/SKILL.md",
+          "category": "design",
+          "description": "Toolkit for styling artifacts with 10 pre-set professional themes with colors/fonts, or generating custom themes on-the-fly.",
+          "unique_capabilities": [
+            "10 pre-built themes (Ocean Depths, Sunset Boulevard, Forest Canopy, Modern Minimalist, Golden Hour, Arctic Frost, Desert Rose, Tech Innovation, Botanical Garden, Midnight Galaxy)",
+            "Visual theme showcase PDF",
+            "Custom theme generation from user descriptions",
+            "Consistent color palette and font pairing application"
+          ],
+          "trigger": "Styling slides, docs, reports, HTML pages with themes"
+        },
+        {
+          "name": "web-artifacts-builder",
+          "path": "skills/web-artifacts-builder/SKILL.md",
+          "category": "engineering",
+          "description": "Suite of tools for creating elaborate multi-component claude.ai HTML artifacts using React, Tailwind CSS, shadcn/ui. Includes init script, bundler, and 40+ pre-installed components.",
+          "unique_capabilities": [
+            "React 18 + TypeScript + Vite + Parcel stack",
+            "Tailwind CSS 3.4.1 with shadcn/ui theming",
+            "40+ pre-installed shadcn/ui components",
+            "Init script (scripts/init-artifact.sh)",
+            "Bundle to single HTML file (scripts/bundle-artifact.sh)",
+            "Path aliases (@/) configured",
+            "Anti-AI-slop design guidelines"
+          ],
+          "trigger": "Complex artifacts requiring state management, routing, or shadcn/ui components"
+        },
+        {
+          "name": "webapp-testing",
+          "path": "skills/webapp-testing/SKILL.md",
+          "category": "engineering-testing",
+          "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI, capturing screenshots, and viewing browser logs.",
+          "unique_capabilities": [
+            "Native Python Playwright script generation",
+            "Server lifecycle management (scripts/with_server.py)",
+            "Static HTML and dynamic webapp testing",
+            "Reconnaissance-then-action pattern (navigate/wait, screenshot/inspect, identify selectors, execute)",
+            "Console log capture",
+            "Element discovery utilities"
+          ],
+          "trigger": "Testing local web applications, verifying frontend functionality, debugging UI"
+        },
+        {
+          "name": "xlsx",
+          "path": "skills/xlsx/SKILL.md",
+          "category": "document",
+          "description": "Excel spreadsheet creation and editing. Source-available, powers Claude document capabilities.",
+          "unique_capabilities": ["Excel creation and editing"],
+          "license": "Source-available (not open source)"
+        }
+      ]
+    },
+
+    "official_plugins": {
+      "name": "anthropics/claude-plugins-official",
+      "url": "https://github.com/anthropics/claude-plugins-official",
+      "stars": 28300,
+      "forks": 3000,
+      "license": "Apache-2.0",
+      "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins",
+      "internal_plugins": [
+        "agent-sdk-dev", "clangd-lsp", "claude-code-setup", "claude-md-management",
+        "code-modernization", "code-review", "code-simplifier", "commit-commands",
+        "csharp-lsp", "cwc-makers", "example-plugin", "explanatory-output-style",
+        "feature-dev", "frontend-design", "gopls-lsp", "hookify", "jdtls-lsp",
+        "kotlin-lsp", "learning-output-style", "lua-lsp", "math-olympiad",
+        "mcp-server-dev", "mcp-tunnels", "php-lsp", "playground", "plugin-dev",
+        "pr-review-toolkit", "pyright-lsp", "ralph-loop", "ruby-lsp",
+        "rust-analyzer-lsp", "security-guidance", "session-report", "skill-creator",
+        "swift-lsp", "typescript-lsp"
+      ],
+      "external_plugins": [
+        "asana", "context7", "discord", "fakechat", "firebase", "github",
+        "gitlab", "greptile", "imessage", "laravel-boost", "linear",
+        "playwright", "serena", "telegram", "terraform"
+      ]
+    },
+
+    "knowledge_work_plugins": {
+      "name": "anthropics/knowledge-work-plugins",
+      "url": "https://github.com/anthropics/knowledge-work-plugins",
+      "stars": 17600,
+      "forks": 2100,
+      "license": "Apache-2.0",
+      "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
+      "domains": {
+        "engineering": {
+          "skills": ["code-review", "incident-response", "system-design", "tech-debt", "testing-strategy", "documentation"],
+          "commands": ["/standup", "/review", "/debug", "/architecture", "/incident", "/deploy-checklist"]
+        },
+        "marketing": {
+          "skills": ["content-creation", "campaign-planning", "brand-voice", "competitive-analysis", "performance-analytics"],
+          "commands": ["/draft-content", "/campaign-plan", "/brand-review", "/competitive-brief", "/performance-report", "/seo-audit", "/email-sequence"],
+          "mcp_integrations": ["Slack", "Canva", "Figma", "HubSpot", "Amplitude", "Notion", "Ahrefs", "Similarweb", "Klaviyo", "Supermetrics"]
+        },
+        "finance": {
+          "skills": ["journal-entry-prep", "reconciliation", "financial-statements", "variance-analysis", "close-management", "audit-support"],
+          "commands": ["/journal-entry", "/reconciliation", "/income-statement", "/variance-analysis", "/sox-testing"]
+        },
+        "legal": {
+          "skills": ["contract-review", "nda-triage", "compliance", "canned-responses", "legal-risk-assessment", "meeting-briefing"],
+          "commands": ["/review-contract", "/triage-nda", "/vendor-check", "/brief", "/respond"]
+        },
+        "product-management": {
+          "skills": ["feature-spec", "roadmap-management", "stakeholder-comms", "user-research-synthesis", "competitive-analysis", "metrics-tracking", "product-brainstorming"],
+          "commands": ["/write-spec", "/roadmap-update", "/stakeholder-update", "/synthesize-research", "/competitive-brief", "/metrics-review", "/brainstorm"]
+        },
+        "other_domains": [
+          "bio-research", "cowork-plugin-management", "customer-support", "data",
+          "design", "enterprise-search", "human-resources", "operations",
+          "partner-built", "pdf-viewer", "productivity", "sales", "small-business"
+        ]
+      }
+    }
+  },
+
+  "microsoft": {
+    "skills_main": {
+      "name": "microsoft/skills",
+      "url": "https://github.com/microsoft/skills",
+      "stars": 2404,
+      "forks": null,
+      "license": "MIT",
+      "description": "Skills, MCP servers, Custom Agents, Agents.md for SDKs to ground Coding Agents. 174 skills across 6 language categories plus Core and Foundry.",
+      "total_skills": 174,
+      "test_scenarios": 1158,
+      "skill_categories": {
+        "core": {
+          "count": 10,
+          "skills": [
+            "cloud-solution-architect", "copilot-sdk", "entra-agent-id",
+            "frontend-design-review", "github-issue-creator", "github-primer-brand",
+            "mcp-builder", "podcast-generation", "skill-creator"
+          ]
+        },
+        "foundry_language_agnostic": {
+          "count": 11,
+          "skills": [
+            "microsoft-foundry", "foundry-projects-resources", "foundry-models",
+            "foundry-hosted-agents", "foundry-toolboxes", "foundry-workflows",
+            "foundry-iq-knowledge-bases", "foundry-managed-skills",
+            "foundry-memory", "foundry-observability", "foundry-governance"
+          ]
+        },
+        "python": {
+          "count": 39,
+          "suffix": "-py",
+          "subcategories": {
+            "foundry_and_ai": ["agent-framework-azure-ai", "azure-ai-contentsafety", "azure-ai-contentunderstanding", "azure-ai-projects", "azure-search-documents"],
+            "m365": ["m365-agents"],
+            "ai_services": ["azure-ai-ml", "azure-ai-textanalytics", "azure-ai-transcription", "azure-ai-translation-document", "azure-ai-translation-text", "azure-ai-vision-imageanalysis", "azure-ai-voicelive", "azure-speech-to-text-rest"],
+            "data_and_storage": ["azure-cosmos-db", "azure-cosmos", "azure-data-tables", "azure-storage-blob", "azure-storage-file-datalake", "azure-storage-file-share", "azure-storage-queue"],
+            "messaging_and_events": ["azure-eventgrid", "azure-eventhub", "azure-messaging-webpubsubservice", "azure-servicebus"],
+            "entra": ["azure-identity", "azure-keyvault"],
+            "monitoring": ["azure-monitor-ingestion", "azure-monitor-opentelemetry-exporter", "azure-monitor-opentelemetry", "azure-monitor-query"],
+            "integration_and_management": ["azure-appconfiguration", "azure-containerregistry", "azure-mgmt-apicenter", "azure-mgmt-apimanagement", "azure-mgmt-botservice"],
+            "patterns_and_frameworks": ["azure-mgmt-fabric", "fastapi-router", "pydantic-models"]
+          }
+        },
+        "dotnet": {
+          "count": 28,
+          "suffix": "-dotnet",
+          "subcategories": {
+            "foundry_and_ai": ["azure-ai-document-intelligence", "azure-ai-openai", "azure-ai-projects", "azure-ai-voicelive", "azure-mgmt-weightsandbiases", "azure-search-documents"],
+            "m365": ["m365-agents"],
+            "data_and_storage": ["azure-mgmt-fabric", "azure-resource-manager-cosmosdb", "azure-resource-manager-mysql", "azure-resource-manager-postgresql", "azure-resource-manager-redis", "azure-resource-manager-sql"],
+            "messaging": ["azure-eventgrid", "azure-eventhub", "azure-servicebus"],
+            "entra": ["azure-identity", "azure-security-keyvault-keys", "microsoft-azure-webjobs-extensions-authentication-events"],
+            "compute_and_integration": ["azure-maps-search", "azure-mgmt-apicenter", "azure-mgmt-apimanagement", "azure-mgmt-botservice", "azure-resource-manager-durabletask", "azure-resource-manager-playwright"],
+            "monitoring_and_partner": ["azure-mgmt-applicationinsights", "azure-mgmt-arizeaiobservabilityeval", "azure-mgmt-mongodbatlas"]
+          }
+        },
+        "typescript": {
+          "count": 25,
+          "suffix": "-ts",
+          "subcategories": {
+            "foundry_and_ai": ["azure-ai-contentsafety", "azure-ai-document-intelligence", "azure-ai-projects", "azure-ai-translation", "azure-ai-voicelive", "azure-search-documents"],
+            "m365": ["m365-agents"],
+            "data_and_storage": ["azure-cosmos", "azure-postgres", "azure-storage-blob", "azure-storage-file-share", "azure-storage-queue"],
+            "messaging": ["azure-eventhub", "azure-servicebus", "azure-web-pubsub"],
+            "entra_and_integration": ["azure-appconfiguration", "azure-identity", "azure-keyvault-keys", "azure-keyvault-secrets"],
+            "monitoring_and_frontend": ["azure-microsoft-playwright-testing", "azure-monitor-opentelemetry", "frontend-ui-dark", "react-flow-node", "zustand-store"],
+            "infrastructure": ["aspire"]
+          }
+        },
+        "java": {
+          "count": 26,
+          "suffix": "-java",
+          "subcategories": {
+            "foundry_and_ai": ["azure-ai-anomalydetector", "azure-ai-contentsafety", "azure-ai-formrecognizer", "azure-ai-projects", "azure-ai-vision-imageanalysis", "azure-ai-voicelive"],
+            "communication": ["azure-communication-callautomation", "azure-communication-callingserver", "azure-communication-chat", "azure-communication-common", "azure-communication-sms"],
+            "data_and_storage": ["azure-cosmos", "azure-data-tables", "azure-storage-blob"],
+            "messaging": ["azure-eventgrid", "azure-eventhub", "azure-messaging-webpubsub"],
+            "entra": ["azure-identity", "azure-security-keyvault-keys", "azure-security-keyvault-secrets"],
+            "monitoring_and_integration": ["azure-appconfiguration", "azure-compute-batch", "azure-monitor-ingestion", "azure-monitor-opentelemetry-exporter", "azure-monitor-query"]
+          }
+        },
+        "rust": {
+          "count": 7,
+          "suffix": "-rust",
+          "skills": [
+            "azure-identity", "azure-keyvault-certificates", "azure-keyvault-keys",
+            "azure-keyvault-secrets", "azure-cosmos", "azure-storage-blob", "azure-eventhub"
+          ]
+        }
+      }
+    },
+
+    "azure_skills": {
+      "name": "microsoft/azure-skills",
+      "url": "https://github.com/microsoft/azure-skills",
+      "stars": 1102,
+      "license": "MIT",
+      "description": "Official agent plugin providing skills and MCP server configurations for Azure scenarios. Three-layer architecture: Skills (brain), Azure MCP Server (hands with 200+ tools), Foundry MCP (AI specialist).",
+      "total_skills": 23,
+      "skills_by_category": {
+        "build_deploy_evolve": [
+          "azure-prepare", "azure-validate", "azure-deploy", "azure-upgrade",
+          "azure-enterprise-infra-planner", "azure-hosted-copilot-sdk",
+          "azure-kubernetes", "airunway-aks-setup"
+        ],
+        "troubleshoot_monitor_govern": [
+          "azure-diagnostics", "appinsights-instrumentation",
+          "azure-compliance", "azure-resource-lookup", "azure-quotas"
+        ],
+        "optimize_architecture_cost": [
+          "azure-cost", "azure-compute", "azure-resource-visualizer", "azure-cloud-migrate"
+        ],
+        "data_ai_identity_platform": [
+          "azure-ai", "azure-aigateway", "azure-storage", "azure-kusto",
+          "azure-messaging", "azure-rbac", "entra-app-registration", "microsoft-foundry"
+        ]
+      },
+      "mcp_servers": ["Azure MCP Server (200+ tools across 40+ Azure services)", "Foundry MCP (model catalog, deployments, agents, evaluations)"]
+    },
+
+    "power_platform_skills": {
+      "name": "microsoft/power-platform-skills",
+      "url": "https://github.com/microsoft/power-platform-skills",
+      "stars": 312,
+      "license": "MIT",
+      "description": "Official agent skills/plugins for Power Platform development. Plugin marketplace for Claude Code and GitHub Copilot.",
+      "plugins": [
+        {
+          "name": "power-pages",
+          "description": "Create and deploy Power Pages sites using modern development approaches (React, Angular, Vue, Astro SPAs)"
+        },
+        {
+          "name": "model-apps",
+          "description": "Build and deploy Power Apps generative pages for model-driven apps (React + TypeScript + Fluent)"
+        },
+        {
+          "name": "code-apps",
+          "description": "Build and deploy Power Apps code apps connected to Power Platform via connectors (React + Vite + TypeScript)"
+        },
+        {
+          "name": "canvas-apps",
+          "description": "Author Power Apps Canvas Apps using the Canvas Authoring MCP server (PA YAML, requires .NET 10)"
+        }
+      ]
+    },
+
+    "copilot_studio_skills": {
+      "name": "microsoft/skills-for-copilot-studio",
+      "url": "https://github.com/microsoft/skills-for-copilot-studio",
+      "stars": 265,
+      "license": "MIT",
+      "description": "Plugin for Claude Code, GitHub Copilot CLI, and VS Code enabling authoring, testing, and troubleshooting of Microsoft Copilot Studio agents via YAML files.",
+      "agents": [
+        {"name": "copilot-studio-manage", "category": "Lifecycle Management", "purpose": "Clone, push, pull, and sync agent content between local files and the cloud"},
+        {"name": "copilot-studio-author", "category": "Content Authoring", "purpose": "Create and edit YAML (topics, actions, knowledge, triggers, variables)"},
+        {"name": "copilot-studio-test", "category": "Testing", "purpose": "Test published agents - point-tests, batch suites, or evaluation analysis"},
+        {"name": "copilot-studio-advisor", "category": "Design & Troubleshooting", "purpose": "Design guidance, agent review, and troubleshooting"}
+      ]
+    },
+
+    "fabric_skills": {
+      "name": "microsoft/skills-for-fabric",
+      "url": "https://github.com/microsoft/skills-for-fabric",
+      "stars": 371,
+      "license": "MIT",
+      "description": "A collection of skills and MCP systems to enable users of CLI, VSCode, Claude to operate over Microsoft Fabric.",
+      "skill_bundles": [
+        {"name": "fabric-skills", "description": "Full bundle covering authoring, consumption, operations, migration, and e2e architecture"},
+        {"name": "fabric-authoring", "description": "Creating and managing Fabric items through REST APIs, CLI automation, notebooks, T-SQL, KQL, Dataflows Gen2, Eventstreams, and semantic models"},
+        {"name": "fabric-consumption", "description": "Read-only exploration and query workflows across Warehouses, Lakehouses, Power BI, Eventhouse/KQL, Eventstreams, Dataflows Gen2, and catalog search"},
+        {"name": "fabric-operations", "description": "Performance and health diagnostics including warehouse query insights and slow-query investigation"}
+      ]
+    },
+
+    "other_repos": [
+      {
+        "name": "microsoft/SkillOpt",
+        "url": "https://github.com/microsoft/SkillOpt",
+        "stars": 1675,
+        "description": "Text-space optimizer that trains reusable natural-language skills for frozen LLM agents through trajectory-driven edits"
+      },
+      {
+        "name": "microsoft/hve-core",
+        "url": "https://github.com/microsoft/hve-core",
+        "stars": 1085,
+        "description": "Hypervelocity Engineering components (instructions, prompts, agents, and skills)"
+      },
+      {
+        "name": "microsoft/waza",
+        "url": "https://github.com/microsoft/waza",
+        "stars": 942,
+        "description": "CLI/Framework for Agent Skills - create, test, measure and improve skill quality and effectiveness"
+      },
+      {
+        "name": "microsoft/Dataverse-skills",
+        "url": "https://github.com/microsoft/Dataverse-skills",
+        "stars": 108,
+        "description": "Microsoft Dataverse skills for AI coding agents wrapping the Dataverse MCP server, CLI, Python SDK, and PAC CLI"
+      },
+      {
+        "name": "microsoft/win-dev-skills",
+        "url": "https://github.com/microsoft/win-dev-skills",
+        "stars": 76,
+        "description": "Agents and skills for building Windows apps with WinUI 3 and the Windows App SDK"
+      },
+      {
+        "name": "microsoft/BCQuality",
+        "url": "https://github.com/microsoft/BCQuality",
+        "stars": 70,
+        "description": "Quality skills and knowledge for Business Central development"
+      }
+    ]
+  },
+
+  "google": {
+    "status": "NO_OFFICIAL_SKILLS_FOUND",
+    "searches_performed": [
+      "github.com/google?q=claude+skill - 0 results",
+      "github.com/google?q=agent+skill+SKILL.md - 0 results"
+    ],
+    "note": "Google has no publicly available Claude Code skills or Agent Skills repositories as of 2026-05-28"
+  },
+
+  "openai": {
+    "status": "NO_OFFICIAL_SKILLS_FOUND",
+    "searches_performed": [
+      "github.com/openai?q=agent+skill - 0 results"
+    ],
+    "note": "OpenAI has no publicly available Agent Skills repositories. OpenAI Codex uses its own instruction format (AGENTS.md), not the Agent Skills standard."
+  },
+
+  "agent_skills_spec": {
+    "url": "https://agentskills.io/specification",
+    "standard_name": "Agent Skills",
+    "governing_body": "agentskills.io",
+    "supported_by": ["Claude Code", "Claude.ai", "Claude API", "Claude Cowork"],
+    "required_fields": {
+      "name": "Max 64 chars, lowercase alphanumeric + hyphens, must match parent directory name",
+      "description": "Max 1024 chars, describes what skill does and when to use it"
+    },
+    "optional_fields": {
+      "license": "License name or reference to bundled file",
+      "compatibility": "Max 500 chars, environment requirements",
+      "metadata": "Arbitrary key-value mapping",
+      "allowed-tools": "Space-separated pre-approved tools (experimental)"
+    },
+    "directory_structure": {
+      "SKILL.md": "Required: metadata + instructions",
+      "scripts/": "Optional: executable code",
+      "references/": "Optional: additional documentation",
+      "assets/": "Optional: templates, resources"
+    },
+    "progressive_disclosure": {
+      "level_1_metadata": "~100 tokens - name and description loaded at startup",
+      "level_2_instructions": "<5000 tokens recommended - full SKILL.md body loaded when activated",
+      "level_3_resources": "As needed - scripts/, references/, assets/ loaded on demand"
+    }
+  },
+
+  "bundled_skills": {
+    "description": "Built into Claude Code itself, not in the skills repo",
+    "skills": [
+      {"name": "/code-review", "purpose": "Review code diffs for correctness bugs"},
+      {"name": "/batch", "purpose": "Batch operations"},
+      {"name": "/debug", "purpose": "Debugging assistance"},
+      {"name": "/loop", "purpose": "Recurring interval execution"},
+      {"name": "/claude-api", "purpose": "Claude API development (bundled version)"},
+      {"name": "/run", "purpose": "Launch and drive app to see changes working"},
+      {"name": "/verify", "purpose": "Build and run app to confirm code changes work"},
+      {"name": "/run-skill-generator", "purpose": "Teach /run and /verify how to build and launch project"},
+      {"name": "/init", "purpose": "Initialize CLAUDE.md file"},
+      {"name": "/review", "purpose": "Review a pull request"},
+      {"name": "/security-review", "purpose": "Security review of pending changes"}
+    ]
+  },
+
+  "summary": {
+    "total_anthropic_skills_and_plugins": "17 skills + 38 internal plugins + 15 external plugins + 20 knowledge-work domains = 90 total",
+    "total_microsoft_skills": "174 (main) + 23 (azure) + 4 (power platform) + 4 (copilot studio) + 4 (fabric) = 209 total",
+    "total_google_skills": "0 (none found)",
+    "total_openai_skills": "0 (none found - uses AGENTS.md format instead)",
+    "grand_total": "299 skills/plugins across Anthropic and Microsoft",
+    "key_finding": "The numbers in your original query (17 Anthropic, 133 Microsoft, 27 Google, 42 OpenAI) do not match reality. Anthropic has 17 skills in their skills repo but 90+ total across all repos. Microsoft has 209+ skills. Google and OpenAI have zero public Agent Skills."
+  }
+}

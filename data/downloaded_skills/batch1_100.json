@@ -1,0 +1,736 @@
+{
+  "metadata": {
+    "generated": "2026-05-29T01:41:26.585Z",
+    "total_new_repos": 118,
+    "search_queries_used": 16,
+    "deduplicated_against_existing": 1729,
+    "sources": [
+      "GitHub API: claude skill in:name,description",
+      "GitHub API: claude code skill",
+      "GitHub API: SKILL.md claude",
+      "GitHub API: agent skill claude",
+      "GitHub API: claude plugin skill",
+      "GitHub API: claude slash command",
+      "GitHub API: claude hook skill agent",
+      "GitHub API: .claude/commands",
+      "GitHub API: claude code custom skills",
+      "GitHub API: claude code rules hooks skills",
+      "GitHub API: .claude skills agents markdown",
+      "GitHub API: ai coding agent skill md",
+      "GitHub API: claude code config agents skills",
+      "GitHub API: claude pentest security skill",
+      "GitHub API: claude skill devops deploy",
+      "GitHub API: claude skill data science ML"
+    ]
+  },
+  "repos": [
+    {
+      "name": "mattpocock/skills",
+      "stars": 110198,
+      "description": "Skills for Real Engineers. Straight from my .claude directory.",
+      "has_skill_md": true
+    },
+    {
+      "name": "lsdefine/GenericAgent",
+      "stars": 12230,
+      "description": "Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system control",
+      "has_skill_md": true
+    },
+    {
+      "name": "runkids/skillshare",
+      "stars": 2007,
+      "description": "Sync skills across all AI CLI tools with one command. Supporting Codex, Claude Code, OpenClaw",
+      "has_skill_md": true
+    },
+    {
+      "name": "glittercowboy/taches-cc-resources",
+      "stars": 1940,
+      "description": "A collection of custom Claude Code resources to make life easier",
+      "has_skill_md": true
+    },
+    {
+      "name": "zilliztech/memsearch",
+      "stars": 1861,
+      "description": "Persistent unified memory layer for all AI agents backed by Markdown and Milvus",
+      "has_skill_md": true
+    },
+    {
+      "name": "OpenCoworkAI/open-cowork",
+      "stars": 1441,
+      "description": "Open-source AI agent desktop app for Windows and macOS with Claude Code, MCP tools, and Skills",
+      "has_skill_md": true
+    },
+    {
+      "name": "eugeniughelbur/obsidian-second-brain",
+      "stars": 1421,
+      "description": "Cross-CLI skill for Obsidian turning vaults into an AI-first second brain",
+      "has_skill_md": true
+    },
+    {
+      "name": "browserwing/browserwing",
+      "stars": 1283,
+      "description": "BrowserWing turns your browser actions into MCP commands or Claude Skill for AI agent control",
+      "has_skill_md": true
+    },
+    {
+      "name": "caliber-ai-org/ai-setup",
+      "stars": 1094,
+      "description": "Continuously sync your AI setups with one command. Agent skills, MCPs and config files.",
+      "has_skill_md": true
+    },
+    {
+      "name": "modu-ai/moai-adk",
+      "stars": 1039,
+      "description": "SPEC-First Agentic Development Kit for Claude Code with 24 AI agents and 52 skills",
+      "has_skill_md": true
+    },
+    {
+      "name": "numman-ali/n-skills",
+      "stars": 992,
+      "description": "Curated plugin marketplace for AI agents - works with Claude Code, Codex, and openskills",
+      "has_skill_md": true
+    },
+    {
+      "name": "Astro-Han/karpathy-llm-wiki",
+      "stars": 939,
+      "description": "Agent Skills-compatible LLM wiki for Claude Code, Cursor, and Codex. Karpathy-style knowledge base",
+      "has_skill_md": true
+    },
+    {
+      "name": "vstorm-co/pydantic-deepagents",
+      "stars": 821,
+      "description": "Build Claude Code-style deep agents in Python with tool-calling, sandboxed execution, skills",
+      "has_skill_md": true
+    },
+    {
+      "name": "iannuttall/dotagents",
+      "stars": 686,
+      "description": "One location for all hooks, commands, skills, and AGENT/CLAUDE.md files",
+      "has_skill_md": true
+    },
+    {
+      "name": "hashicorp/agent-skills",
+      "stars": 640,
+      "description": "Agent skills and Claude Code plugins for HashiCorp products",
+      "has_skill_md": true
+    },
+    {
+      "name": "blader/napkin",
+      "stars": 539,
+      "description": "Claude Code skill that gives the agent persistent memory of its mistakes via per-repo scratchpad",
+      "has_skill_md": true
+    },
+    {
+      "name": "aitytech/agentkits-marketing",
+      "stars": 522,
+      "description": "Enterprise-grade AI marketing automation for Claude Code, Cursor, GitHub Copilot",
+      "has_skill_md": true
+    },
+    {
+      "name": "AgentSkillOS/SkillAnything",
+      "stars": 436,
+      "description": "Making ANY Software Skill-Native. Auto-generate production-ready AI Agent Skills.",
+      "has_skill_md": true
+    },
+    {
+      "name": "stevesolun/ctx",
+      "stars": 371,
+      "description": "Skill, agent, MCP, and harness recommendations for Claude Code with 102K-node knowledge graph",
+      "has_skill_md": true
+    },
+    {
+      "name": "cwinvestments/memstack",
+      "stars": 359,
+      "description": "Structured skill framework for Claude Code with 127 skills and localhost dashboard",
+      "has_skill_md": true
+    },
+    {
+      "name": "jessepwj/CCteam-creator",
+      "stars": 287,
+      "description": "Multi-agent team orchestration skill for Claude Code with parallel AI agent teams",
+      "has_skill_md": true
+    },
+    {
+      "name": "zhukunpenglinyutong/ai-max",
+      "stars": 284,
+      "description": "One-click boost for Claude Code intelligence with production-grade agents, skills, hooks",
+      "has_skill_md": true
+    },
+    {
+      "name": "WoJiSama/skill-based-architecture",
+      "stars": 271,
+      "description": "A meta-skill that produces skills. Point it at any codebase and it distills rules and workflows.",
+      "has_skill_md": true
+    },
+    {
+      "name": "jdrhyne/agent-skills",
+      "stars": 233,
+      "description": "A collection of AI agent skills for Clawdbot, Claude Code, Codex",
+      "has_skill_md": true
+    },
+    {
+      "name": "leemysw/feishu-docx",
+      "stars": 211,
+      "description": "Feishu/Lark Docs, Sheet, Bitable to Markdown - AI Agent-friendly knowledge base exporter",
+      "has_skill_md": true
+    },
+    {
+      "name": "jtydhr88/comfyui-custom-node-skills",
+      "stars": 210,
+      "description": "A curated collection of Claude Code skills for developing ComfyUI custom nodes",
+      "has_skill_md": true
+    },
+    {
+      "name": "nicepkg/ai-workflow",
+      "stars": 195,
+      "description": "170+ pre-built skills for Claude Code, Cursor, Codex and 14+ AI tools with domain expertise",
+      "has_skill_md": true
+    },
+    {
+      "name": "shanliuling/skills-link",
+      "stars": 190,
+      "description": "Sync your local skills across 41+ AI coding agents with a single command",
+      "has_skill_md": true
+    },
+    {
+      "name": "AeternaLabsHQ/pullmd",
+      "stars": 182,
+      "description": "Self-hosted URL-to-Markdown service for humans and AI agents. PWA + REST + MCP + Claude Code skill",
+      "has_skill_md": true
+    },
+    {
+      "name": "ImGoodBai/goodable",
+      "stars": 179,
+      "description": "Local-first Desktop AI Workspace powered by Claude Agent SDK",
+      "has_skill_md": true
+    },
+    {
+      "name": "khoj-ai/pipali",
+      "stars": 161,
+      "description": "Research, create, automate. Get an AI co-worker on your machine.",
+      "has_skill_md": true
+    },
+    {
+      "name": "917Dhj/DeepPaperNote",
+      "stars": 155,
+      "description": "Agent skill for deep-reading a single paper and generating high-quality Obsidian-style notes",
+      "has_skill_md": true
+    },
+    {
+      "name": "hnaymyh123-henry/claude-dev-skill",
+      "stars": 112,
+      "description": "Claude Code custom skill that turns Claude into a Tech Lead coordinating parallel Worker Agents",
+      "has_skill_md": true
+    },
+    {
+      "name": "chenhg5/agencycli",
+      "stars": 111,
+      "description": "Lightweight CLI to build self-managing AI agent teams. Define roles, skills and projects in Markdown",
+      "has_skill_md": true
+    },
+    {
+      "name": "nekocode/filetree-skill",
+      "stars": 108,
+      "description": "A Claude Code plugin that maintains FILETREE.md",
+      "has_skill_md": true
+    },
+    {
+      "name": "TheCraigHewitt/skills",
+      "stars": 106,
+      "description": "AI skills for founders, sales teams, and creators. 47 skills across CEO, Sales, YouTube, General",
+      "has_skill_md": true
+    },
+    {
+      "name": "Aedelon/claude-code-blueprint",
+      "stars": 105,
+      "description": "Production-grade Claude Code configuration: skills, agents, hooks, rules, and permissions as a system",
+      "has_skill_md": true
+    },
+    {
+      "name": "robertguss/claude-code-toolkit",
+      "stars": 89,
+      "description": "Collection of custom skills extending Claude capabilities with specialized workflows and methods",
+      "has_skill_md": true
+    },
+    {
+      "name": "nbashaw/claude-cs",
+      "stars": 88,
+      "description": "Claude Code skill for building custom customer support automation for your company",
+      "has_skill_md": true
+    },
+    {
+      "name": "zephyrwang6/brand-design-md",
+      "stars": 85,
+      "description": "Claude Code Skill that gives your AI agent the design language of 62 world-class brands",
+      "has_skill_md": true
+    },
+    {
+      "name": "agentopology/agentopology",
+      "stars": 83,
+      "description": "The Terraform for AI agents. Define your team once, deploy to Claude Code, OpenClaw, Cursor",
+      "has_skill_md": true
+    },
+    {
+      "name": "kcosr/assistant",
+      "stars": 82,
+      "description": "Panel-based personal assistant with plugin architecture for productivity workflows",
+      "has_skill_md": true
+    },
+    {
+      "name": "veniceai/skills",
+      "stars": 80,
+      "description": "Agent Skills for the Venice.ai API with SKILL.md for agent runtimes",
+      "has_skill_md": true
+    },
+    {
+      "name": "jellydn/my-ai-tools",
+      "stars": 78,
+      "description": "Comprehensive configuration management for AI coding tools - Claude Code, OpenCode, Amp, Codex",
+      "has_skill_md": true
+    },
+    {
+      "name": "WorldFlowAI/everything-claude-code",
+      "stars": 63,
+      "description": "Claude Code toolkit - agents, commands, skills, rules, and hooks for productive AI-assisted development",
+      "has_skill_md": true
+    },
+    {
+      "name": "solanabr/solana-claude",
+      "stars": 63,
+      "description": "Claude Code configs for expert Solana builder. CLAUDE.md, agents, commands, hooks, rules, skills",
+      "has_skill_md": true
+    },
+    {
+      "name": "jianshuo/claude-skills",
+      "stars": 63,
+      "description": "13 Claude Code skills for video production: transcribe, translate, dub, multicam, subtitles, reframe",
+      "has_skill_md": true
+    },
+    {
+      "name": "TerminalSkills/skills",
+      "stars": 60,
+      "description": "Open-source library of AI agent skills - SKILL.md files for Claude Code, Codex, Gemini CLI",
+      "has_skill_md": true
+    },
+    {
+      "name": "alice-dot-io/caterpillar",
+      "stars": 60,
+      "description": "Security scanning library for AI agent skill files for dangerous or malicious behavior",
+      "has_skill_md": true
+    },
+    {
+      "name": "toroleapinc/claude-brain",
+      "stars": 60,
+      "description": "Sync your Claude Code brain across machines with intelligent semantic merge",
+      "has_skill_md": true
+    },
+    {
+      "name": "travisjneuman/.claude",
+      "stars": 58,
+      "description": "The Ultimate Claude Code Toolkit - 127 skills, 86 agents, 109 marketplace repos, 30 commands",
+      "has_skill_md": true
+    },
+    {
+      "name": "ZeroLu/Ultimate-AI-Media-Generator-Skill",
+      "stars": 54,
+      "description": "Open-source AI image generator skill and video generator skill for Codex, Claude Code",
+      "has_skill_md": true
+    },
+    {
+      "name": "backnotprop/rg_history",
+      "stars": 53,
+      "description": "Agent Skill - The only memory Claude Code needs exists in the file system",
+      "has_skill_md": true
+    },
+    {
+      "name": "jonathanmalkin/jules",
+      "stars": 52,
+      "description": "Claude Code Reference Implementation - 30 skills, 23 rules, 9 hooks, 5 agents",
+      "has_skill_md": true
+    },
+    {
+      "name": "maipianworni/SkillTree",
+      "stars": 51,
+      "description": "Skill hierarchy router tree generator for AI coding agents that splits monolithic skills into trees",
+      "has_skill_md": true
+    },
+    {
+      "name": "Hao0321/ai-media-generator",
+      "stars": 51,
+      "description": "Zero-skill cinema. Senior-director prompts on autopilot. Claude Code Skill for AI image and video",
+      "has_skill_md": true
+    },
+    {
+      "name": "nicepkg/vsync",
+      "stars": 49,
+      "description": "Sync MCP servers, Skills, Agents and Commands across Claude Code, Cursor, OpenCode, Codex",
+      "has_skill_md": true
+    },
+    {
+      "name": "LeeJuOh/claude-code-zero",
+      "stars": 43,
+      "description": "Complete Claude Code plugin marketplace - agents, skills, hooks, commands, rules, MCPs",
+      "has_skill_md": true
+    },
+    {
+      "name": "fimoklei/pm-ai-playbook",
+      "stars": 38,
+      "description": "Product managers tested playbook for working with AI - skills, workflows, hooks, and rules",
+      "has_skill_md": true
+    },
+    {
+      "name": "vanillaflava/llm-wiki-skills",
+      "stars": 38,
+      "description": "Turn your markdown vault into a compounding knowledge wiki. Six agent skills.",
+      "has_skill_md": true
+    },
+    {
+      "name": "yuvalsuede/agent-media-skill",
+      "stars": 37,
+      "description": "Claude Code skill for AI video and image generation via agent-media CLI",
+      "has_skill_md": true
+    },
+    {
+      "name": "codelably/harmony-claude-code",
+      "stars": 36,
+      "description": "Complete Claude Code configuration collection from Anthropic hackathon winners",
+      "has_skill_md": true
+    },
+    {
+      "name": "lauvsong/claude-soul",
+      "stars": 35,
+      "description": "Custom Claude Code settings - rules, hooks, skills, and scheduled tasks",
+      "has_skill_md": true
+    },
+    {
+      "name": "WhitehatD/crag",
+      "stars": 35,
+      "description": "The bedrock layer for AI coding agents. One governance.md. Any project. Never stale.",
+      "has_skill_md": true
+    },
+    {
+      "name": "yunyiliu/cvpr-2026-poster-skill",
+      "stars": 35,
+      "description": "Reusable CVPR 2026 poster planning skill for Codex and Claude Code",
+      "has_skill_md": true
+    },
+    {
+      "name": "aidankinzett/claude-git-pr-skill",
+      "stars": 33,
+      "description": "Professional GitHub PR review skill for Claude Code with pending reviews and code suggestions",
+      "has_skill_md": true
+    },
+    {
+      "name": "Aboudjem/solidity-style-guide",
+      "stars": 31,
+      "description": "AI-ready Solidity style guide for Solidity 0.8.30 with naming, layout, NatSpec, custom errors",
+      "has_skill_md": true
+    },
+    {
+      "name": "KaQus/claude-code-pentest",
+      "stars": 30,
+      "description": "Automate the full pentest process with six Claude Code skills covering recon and exploit chains",
+      "has_skill_md": true
+    },
+    {
+      "name": "BayramAnnakov/2026-coach",
+      "stars": 30,
+      "description": "Executive coaching skill for planning your 2026 using research-backed process goals",
+      "has_skill_md": true
+    },
+    {
+      "name": "DNYoussef/context-cascade",
+      "stars": 30,
+      "description": "Context Cascade - Nested Plugin Architecture for Claude Code saving 90%+ context space",
+      "has_skill_md": true
+    },
+    {
+      "name": "MalekAG/claude-code-setup",
+      "stars": 28,
+      "description": "Claude Code power-user setup: 5 agents, 32 skills, notification hooks, workflow rules",
+      "has_skill_md": true
+    },
+    {
+      "name": "TKONIY/tutorial-any-repo",
+      "stars": 27,
+      "description": "Claude Code skill: Generate file-by-file code tutorial websites for any repository",
+      "has_skill_md": true
+    },
+    {
+      "name": "whatnickcodes/clappie",
+      "stars": 27,
+      "description": "Turn Claude Code into a 24/7 personal agent you can text from your phone",
+      "has_skill_md": true
+    },
+    {
+      "name": "ysyecust/everything-claude-code",
+      "stars": 27,
+      "description": "Complete collection of Claude Code configs for C++20 HPC development",
+      "has_skill_md": true
+    },
+    {
+      "name": "KreerC/ACCESSIBILITY.md",
+      "stars": 26,
+      "description": "SKILL.md for web accessibility by real accessibility experts",
+      "has_skill_md": true
+    },
+    {
+      "name": "jung-wan-kim/claude-config-editor",
+      "stars": 24,
+      "description": "Visual Config Editor for Claude Code - Drag and Drop Hook Pipeline, Agent Workflow, Skill Editor",
+      "has_skill_md": true
+    },
+    {
+      "name": "haidrrrry/compose-kotlin-agent-skills",
+      "stars": 24,
+      "description": "Jetpack Compose and Kotlin AI agent skills for Cursor, Claude Code, Codex, Gemini",
+      "has_skill_md": true
+    },
+    {
+      "name": "crystian/skills",
+      "stars": 23,
+      "description": "Open collection of AI agent skills - reusable, framework-agnostic SKILL.md packages",
+      "has_skill_md": true
+    },
+    {
+      "name": "leviathofnoesia/AgentCompiler",
+      "stars": 22,
+      "description": "Converts skill/framework documentation into compressed AGENTS.md indexes for AI coding agents",
+      "has_skill_md": true
+    },
+    {
+      "name": "Erikote04/Swift-API-Design-Guidelines-Agent-Skill",
+      "stars": 21,
+      "description": "Swift API Design Guidelines Agent Skill for AI coding tools supporting Agent Skills format",
+      "has_skill_md": true
+    },
+    {
+      "name": "coleam00/claude-code-new-features-early-2026",
+      "stars": 20,
+      "description": "Demo project showcasing new Claude Code features from early 2026 including custom agents and skills",
+      "has_skill_md": true
+    },
+    {
+      "name": "Terryc21/tutorial-creator",
+      "stars": 20,
+      "description": "Generate personalized coding lessons from your own codebase. A Claude Code skill.",
+      "has_skill_md": true
+    },
+    {
+      "name": "amkessler/nicar2026_skills_in_codex_claude",
+      "stars": 19,
+      "description": "Materials for NICAR 2026 session on using skills to aid in reliable reproducible analysis tasks",
+      "has_skill_md": true
+    },
+    {
+      "name": "zhiheng-huang/toolloop",
+      "stars": 18,
+      "description": "Multi-LLM agent framework with Claude Code-like tools for DeepSeek, Claude, GPT, Llama",
+      "has_skill_md": true
+    },
+    {
+      "name": "pravinmishraaws/Ultimate-Agentic-DevOps-with-Claude-Code",
+      "stars": 18,
+      "description": "Build, deploy, and operate AWS infrastructure using AI agents, skills, and safety guardrails",
+      "has_skill_md": true
+    },
+    {
+      "name": "ai-evos/agent-skills",
+      "stars": 18,
+      "description": "Decades of operational expertise from logistics, manufacturing, retail and energy codified into agent skills",
+      "has_skill_md": true
+    },
+    {
+      "name": "xeeva/Genesis",
+      "stars": 16,
+      "description": "Bootstrap fully-equipped Claude Code projects in under two minutes with agents, skills, hooks",
+      "has_skill_md": true
+    },
+    {
+      "name": "leejpsd/typescript-react-patterns",
+      "stars": 15,
+      "description": "Production-grade TypeScript patterns for React and Next.js - Agent Skill for Claude Code",
+      "has_skill_md": true
+    },
+    {
+      "name": "philoserf/claude-code-config",
+      "stars": 12,
+      "description": "Comprehensive Claude Code configuration with agents, skills, hooks, and automation",
+      "has_skill_md": true
+    },
+    {
+      "name": "a-tokyo/aiworkspace",
+      "stars": 12,
+      "description": "Set up and manage AI agent skills and configs for Cursor, Claude Code, Codex across workspaces",
+      "has_skill_md": true
+    },
+    {
+      "name": "dnouri/ai-config",
+      "stars": 12,
+      "description": "Skills and extensions for pi-coding-agent, Claude Code, Codex CLI",
+      "has_skill_md": true
+    },
+    {
+      "name": "mattbaconz/signal",
+      "stars": 10,
+      "description": "SIGNAL - Agent Skills: terse structured output, git workflow skills, templates, checkpoints",
+      "has_skill_md": true
+    },
+    {
+      "name": "anivar/zod-skill",
+      "stars": 10,
+      "description": "AI agent skill for Zod v4 with 27 rules covering schema design, parsing, error handling",
+      "has_skill_md": true
+    },
+    {
+      "name": "as167888/yixiu-analysis-skill",
+      "stars": 9,
+      "description": "Game industry and investment analysis Claude Code Skill distilled from expert knowledge",
+      "has_skill_md": true
+    },
+    {
+      "name": "nraford7/creative-diversification",
+      "stars": 9,
+      "description": "Claude Code skill implementing Recursive Diversification for creative content generation",
+      "has_skill_md": true
+    },
+    {
+      "name": "maxschottke-spec/seo-survival-kit",
+      "stars": 9,
+      "description": "Recovery Operating System for Ecommerce. Ten Claude Code skills for Core-Update recovery",
+      "has_skill_md": true
+    },
+    {
+      "name": "demian-v/resume-creator",
+      "stars": 9,
+      "description": "Claude Code skill that guides you through building a complete ATS-optimized 2-page resume",
+      "has_skill_md": true
+    },
+    {
+      "name": "jrmapa/awesome-agent-skills",
+      "stars": 7,
+      "description": "Explore modular agent skills for dynamic AI development through standardized SKILL.md",
+      "has_skill_md": true
+    },
+    {
+      "name": "Samarth0211/awesome-claude-skills-2026",
+      "stars": 7,
+      "description": "Curated list of 2,300+ Claude Code skills, 10 autonomous agents, and 100 prompt shortcuts for 2026",
+      "has_skill_md": true
+    },
+    {
+      "name": "handsomeZR-netizen/cn-patent-drafter",
+      "stars": 7,
+      "description": "Chinese invention patent Claude Code Skill synchronized with CNIPA 2026 standards",
+      "has_skill_md": true
+    },
+    {
+      "name": "chanmuzi/git-claw",
+      "stars": 6,
+      "description": "Claude Code skill for consistent git commit, PR, and review conventions",
+      "has_skill_md": true
+    },
+    {
+      "name": "nicojunk/claude-ig",
+      "stars": 6,
+      "description": "Full-lifecycle Instagram content engine for Claude Code with 13 sub-skills and 6 specialized agents",
+      "has_skill_md": true
+    },
+    {
+      "name": "wesleysimplicio/PiAPI-Skills",
+      "stars": 5,
+      "description": "Skill bundle for PiAPI covering Midjourney, Suno, Kling, Flux, Hailuo, Luma, Hunyuan",
+      "has_skill_md": true
+    },
+    {
+      "name": "joabgonzalez/ai-agents-skills",
+      "stars": 5,
+      "description": "Modular CLI for distributing 50+ AI agent skills across multiple coding assistants",
+      "has_skill_md": true
+    },
+    {
+      "name": "aihip/android-claude-code-skills",
+      "stars": 4,
+      "description": "Android Kotlin Jetpack Compose Claude Code skills for multiple AI coding agents",
+      "has_skill_md": true
+    },
+    {
+      "name": "HappyHackingSpace/skills",
+      "stars": 4,
+      "description": "Agent Skills for Happy Hacking Space open-source security tools",
+      "has_skill_md": true
+    },
+    {
+      "name": "anivar/jest-skill",
+      "stars": 4,
+      "description": "AI agent skill for Jest 29/30 with 28 rules covering mocks, async, timers, snapshots, CI",
+      "has_skill_md": true
+    },
+    {
+      "name": "anivar/developer-docs-framework",
+      "stars": 4,
+      "description": "AI agent skill for technical docs using Diataxis with 27 rules and 6 style guides",
+      "has_skill_md": true
+    },
+    {
+      "name": "Samuelca6399/AbsolutelySkilled",
+      "stars": 3,
+      "description": "Production-ready domain-specific skills for AI coding agents using standardized SKILL.md format",
+      "has_skill_md": true
+    },
+    {
+      "name": "indranilbanerjee/socialforge",
+      "stars": 3,
+      "description": "Open-source agency-grade social media production with 16 skills, 25 commands, AI image compositing",
+      "has_skill_md": true
+    },
+    {
+      "name": "vosslab/vosslab-skills",
+      "stars": 2,
+      "description": "Reusable workflow skills for refactoring plans, code review, repository maintenance",
+      "has_skill_md": true
+    },
+    {
+      "name": "rahimdev4/app-store-audit-skill",
+      "stars": 2,
+      "description": "AI-powered pre-submission audit for Apple App Store and Google Play Store with 95+ rules",
+      "has_skill_md": true
+    },
+    {
+      "name": "Jeremy8776/Context-Engine",
+      "stars": 2,
+      "description": "Universal context orchestrator for AI coding agents managing skills, memory, rules across 15+ tools",
+      "has_skill_md": true
+    },
+    {
+      "name": "RyanJuricic26/obsidian-claude-vault",
+      "stars": 2,
+      "description": "Obsidian vault system that gives Claude Code persistent memory across client engagements",
+      "has_skill_md": true
+    },
+    {
+      "name": "Raisecornfritter28/mvsd-ai-skills",
+      "stars": 1,
+      "description": "Deploy discrete purpose-built AI skills for Claude and SKILL.md-compatible agents",
+      "has_skill_md": true
+    },
+    {
+      "name": "xkaluv/harvey",
+      "stars": 1,
+      "description": "AI law firm skill for Claude Code - multi-agent legal analysis, contract review, compliance audits",
+      "has_skill_md": true
+    },
+    {
+      "name": "KunanonJ/codex-skills-hub",
+      "stars": 1,
+      "description": "3,000+ portable SKILL.md skills for ChatGPT Codex, OpenAI Codex, Claude Code, Cursor, Gemini CLI",
+      "has_skill_md": true
+    },
+    {
+      "name": "bitsandtea/postking-skills",
+      "stars": 1,
+      "description": "Teach any AI agent to run your content marketing. Open-source skill for PostKing",
+      "has_skill_md": true
+    }
+  ]
+}
